@@ -51,18 +51,18 @@ and each catalog entry records its source, source digest and license. The licens
 published schemas is [`sources/licenses.toml`](sources/licenses.toml); see
 [Publishing](docs/publishing.md#licenses).
 
-Catalog revision `20261214.1836` (manifest `sha256:c178f91407adaed333ea1e0d951cbba95105ef8ccf886ae801edaef253ee8d32`), prepared from the SchemaStore catalog at commit `d3a5e81083376e1595bb4e5f2bc040cc18ba9bac`, lists 1103 schemas. Each schema is listed under every source of its content: its own document and every dependency bundled into it.
+Catalog revision `20261221.1009` (manifest `sha256:942d97e3b9a77bc43392c378ecdb44fdbdc01ada53c36396a4a8b41f125776af`), prepared from the SchemaStore catalog at commit `900a72c47bc8fe9ffc26a086242e1400cb0d8e08`, lists 1114 schemas. Each schema is listed under every source of its content: its own document and every dependency bundled into it.
 
 ### SchemaStore repository (Apache-2.0)
 
-Files of the SchemaStore repository `https://github.com/SchemaStore/schemastore` at commit `d3a5e81083376e1595bb4e5f2bc040cc18ba9bac`, allowed by the rules `schemastore` and `schemastore-raw` of `sources/licenses.toml`. The notice layer of each of these schemas also carries the LICENSE and NOTICE files of the repository. Its NOTICE file reads:
+Files of the SchemaStore repository `https://github.com/SchemaStore/schemastore` at commit `900a72c47bc8fe9ffc26a086242e1400cb0d8e08`, allowed by the rules `schemastore` and `schemastore-raw` of `sources/licenses.toml`. The notice layer of each of these schemas also carries the LICENSE and NOTICE files of the repository. Its NOTICE file reads:
 
 ```text
 JSON Schema Store
 Copyright 2015-Current Mads Kristensen and Contributors
 ```
 
-726 schemas:
+730 schemas:
 
 - `abc-clinical-demand-forecast-5.1.0`
 - `abc-clinical-demand-forecast-6.0.0`
@@ -86,6 +86,7 @@ Copyright 2015-Current Mads Kristensen and Contributors
 - `aio-wasm-graph-config-1.1.0`
 - `aiproj-1.11`
 - `aiproj-1.12`
+- `aiproj-1.13`
 - `airlock-microgateway-3.2`
 - `algovoi-compliance-receipt-v1`
 - `aliases`
@@ -98,6 +99,7 @@ Copyright 2015-Current Mads Kristensen and Contributors
 - `allstar-config`
 - `allstar-outside`
 - `allstar-scorecard`
+- `allstar-secret-scanning`
 - `allstar-security`
 - `allstar-workflow`
 - `amplify`
@@ -120,6 +122,7 @@ Copyright 2015-Current Mads Kristensen and Contributors
 - `assetlinks`
 - `attw`
 - `aurora-2.0`
+- `aurora-3.0`
 - `ava`
 - `avro-avsc`
 - `aws-cdk-appconfig-featureflags-1.0.0`
@@ -280,6 +283,7 @@ Copyright 2015-Current Mads Kristensen and Contributors
 - `dss-2.0.0`
 - `dtool-dataset-metadata-1.0`
 - `dust`
+- `dutctl`
 - `easyvcr-net`
 - `electron-builder`
 - `elgato-stream-deck-plugin`
@@ -791,6 +795,14 @@ Copyright 2015-Current Mads Kristensen and Contributors
 - `zeropress-wxr-import-base-0.7`
 - `zuul`
 
+### GitHub repository `abhinav077/pairrun` (MIT)
+
+License detected from `LICENSE` at commit `7f5f466d9a07cbf4fcbea4e019f3a18ab685358d`.
+
+1 schema:
+
+- `pairrun`
+
 ### GitHub repository `abhiyoheswaran1/agentloopkit` (MIT)
 
 License detected from `LICENSE` at commit `4bca176ba2b27b041d961f6078e8035476d874e3`.
@@ -891,7 +903,7 @@ License detected from `LICENSE` at commit `bbe75e6ad25423f075237fd39c4331f0b19ea
 
 ### GitHub repository `apache/camel` (Apache-2.0)
 
-License detected from `LICENSE.txt` at commit `0aaefa9860976cb008114b8bc8f2b2dd14b1dec5` with the notice file `NOTICE.txt`.
+License detected from `LICENSE.txt` at commit `7f91656245010eeb34dfddcb09e529c98c7b674e` with the notice file `NOTICE.txt`.
 
 1 schema:
 
@@ -915,7 +927,7 @@ License detected from `LICENSE` at commit `e0a207cf24b984e65b1a8f687f2630da1ac9f
 
 ### GitHub repository `argoproj/argo-workflows` (Apache-2.0)
 
-License detected from `LICENSE` at commit `0cf65ed22e41f0a2ad539f5565d0e0c4be32ac3b`.
+License detected from `LICENSE` at commit `f40c42aaa37f323c80fc10bc245bffe1d912d676`.
 
 1 schema:
 
@@ -937,6 +949,14 @@ License detected from `LICENSE` at commit `22d84c44939dd93a128d2b29fd860563d86d4
 
 - `project-raw-githubusercontent-com`
 - `rule`
+
+### GitHub repository `autotouch-ai/autotouch-go` (MIT)
+
+License detected from `LICENSE` at commit `4716961da801d9d14871c72937a70dbe76b60674`.
+
+1 schema:
+
+- `autotouch`
 
 ### GitHub repository `avanade/beef` (MIT)
 
@@ -998,7 +1018,7 @@ License detected from `LICENSE.txt` at commit `61bba812ce71472684bb7c07f60f1e710
 
 ### GitHub repository `azure/azure-dev` (MIT)
 
-License detected from `LICENSE` at commit `64bb3caead3b1377d2425e9c05c945450bc0e93f`.
+License detected from `LICENSE` at commit `4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c`.
 
 1 schema:
 
@@ -1024,9 +1044,17 @@ License detected from `LICENSE` at commit `945fba4d9d1f6eee61a57f7e9bd0cbaab245b
 
 - `aibench-raw-githubusercontent-com`
 
+### GitHub repository `bakissalabs/i18n-gates` (MIT)
+
+License detected from `LICENSE` at commit `eede05a51feccf5d2b0544491d5592a7c4bfab3e`.
+
+1 schema:
+
+- `i18n-gates`
+
 ### GitHub repository `bastienwirtz/homer` (Apache-2.0)
 
-License detected from `LICENSE` at commit `dad73701aacd88f90e0bfc3bfcb68103de42a736`.
+License detected from `LICENSE` at commit `cc6e49fdd6640334db88cf4884704507cefb5313`.
 
 1 schema:
 
@@ -1058,7 +1086,7 @@ License detected from `LICENSE` at commit `ebc00fd4c1368370783afe91159b41370f79f
 
 ### GitHub repository `bitmovin/bitmovin-api-sdk-examples` (MIT)
 
-License detected from `LICENSE` at commit `40fb07e410c954f0c7257a4769d27575bbd6f72f`.
+License detected from `LICENSE` at commit `029b74a40a0a490a8538bea37cebe41b06eeb965`.
 
 1 schema:
 
@@ -1598,7 +1626,7 @@ License detected from `LICENSE` at commit `b2d3571fae5bbe35e271af4026c59cfc707e9
 
 ### GitHub repository `evg4b/uncors` (MIT)
 
-License detected from `LICENSE` at commit `6f8dcaa2ee35621347749dfb3839387275b77854`.
+License detected from `LICENSE` at commit `f69c4a2dac22a013e5463eb6ec35b0c55ff10f1e`.
 
 1 schema:
 
@@ -1606,15 +1634,31 @@ License detected from `LICENSE` at commit `6f8dcaa2ee35621347749dfb3839387275b77
 
 ### GitHub repository `evilmartians/lefthook` (MIT)
 
-License detected from `LICENSE` at commit `087c9b2fba261e3fb9ec5611ec436119a14daeea`.
+License detected from `LICENSE` at commit `088af2c3977d349e5ed15fade506912d3ef0aa5e`.
 
 1 schema:
 
 - `schema-23`
 
+### GitHub repository `exadev/agent-permissions` (Apache-2.0)
+
+License detected from `LICENSE` at commit `6013b031ae8bbc9dc3a25f6a02b28b71287e28c9`.
+
+1 schema:
+
+- `agent-permissions-raw-githubusercontent-com`
+
+### GitHub repository `f1bonacc1/process-compose` (Apache-2.0)
+
+License detected from `LICENSE` at commit `f767c9382cbbf7d42ed19d139efca3bd72cf259d`.
+
+1 schema:
+
+- `process-compose-schema`
+
 ### GitHub repository `failwyn/webcondenser` (MIT)
 
-License detected from `LICENSE.txt` at commit `35253a400a9d825142bd3d7fa75dc41e67dccf92`.
+License detected from `LICENSE.txt` at commit `073759c824ba18fae7ad3039fa533f4aecc25ee9`.
 
 1 schema:
 
@@ -1622,7 +1666,7 @@ License detected from `LICENSE.txt` at commit `35253a400a9d825142bd3d7fa75dc41e6
 
 ### GitHub repository `firebase/firebase-tools` (MIT)
 
-License detected from `LICENSE` at commit `8d41199f3ecc7d38daaa7363d5f98f0c6a52c0bf`.
+License detected from `LICENSE` at commit `6edbe92b42cad7edf2eb47bc65085f15a353cfbe`.
 
 1 schema:
 
@@ -1697,7 +1741,7 @@ License detected from `LICENSE` at commit `3e0184ff6dce986fb31ce29da688317a30898
 
 ### GitHub repository `godatadriven/dbt-bouncer` (MIT)
 
-License detected from `LICENSE` at commit `4767b96bcba41a687c779f4de9e93dddef984edb`.
+License detected from `LICENSE` at commit `8b0dc59c35aca69a674ae1630002c00b5490710e`.
 
 1 schema:
 
@@ -1713,7 +1757,7 @@ License detected from `LICENSE` at commit `62bab5b232c15b925d31e655ce844ab939c88
 
 ### GitHub repository `googleapis/release-please` (Apache-2.0)
 
-License detected from `LICENSE` at commit `818e766791348adde830353b4f518a635a391ff7` and `LICENSE` at commit `edce3d805ef3ac964d1ba2b29b0f42905f2fa412`.
+License detected from `LICENSE` at commit `709df69c70609f7125b44a868e6a0298f512f054` and `LICENSE` at commit `edce3d805ef3ac964d1ba2b29b0f42905f2fa412`.
 
 2 schemas:
 
@@ -1829,7 +1873,7 @@ License detected from `LICENSE` at commit `cfffecc12667948b7cfb52d06e27f4f893b86
 
 ### GitHub repository `iobroker/iobroker.js-controller` (MIT)
 
-License detected from `LICENSE` at commit `db6f9887322fd09147fc96fcd5bca86084ddfdbc`.
+License detected from `LICENSE` at commit `cbb9acd046eacc2dd223af57d565478ff5bce2ef`.
 
 2 schemas:
 
@@ -1953,7 +1997,7 @@ License detected from `LICENSE` at commit `959e6f782179cb614a41b2beeec15153ed136
 
 ### GitHub repository `karakum-team/karakum` (Apache-2.0)
 
-License detected from `LICENSE` at commit `0ec80b9ce812c51e45fe9243f835b2b866fd2ebc`.
+License detected from `LICENSE` at commit `5f490c67927a8b279de77e08fe9e5daa359bfb10`.
 
 1 schema:
 
@@ -1977,7 +2021,7 @@ License detected from `LICENSE.rst` at commit `d0f2064d94319559fdacba91cce30542e
 
 ### GitHub repository `kometa-team/kometa` (MIT)
 
-License detected from `LICENSE` at commit `606a1c06db28970eab5a176342953a0330283f44` and `LICENSE` at commit `cc35af0686967b74ead474277d9eb16119bc888c`.
+License detected from `LICENSE` at commit `5c01cbd38bdf43fd2852c4d32e242e8d5ec25db4` and `LICENSE` at commit `cc35af0686967b74ead474277d9eb16119bc888c`.
 
 2 schemas:
 
@@ -2067,7 +2111,7 @@ License detected from `LICENSE` at commit `6c58634959a5ca23054795b483bc0c504900f
 
 ### GitHub repository `metalbear-co/mirrord` (MIT)
 
-License detected from `LICENSE` at commit `6c52343d434f0788624cef54529d84450326307e`.
+License detected from `LICENSE` at commit `36ed0ab8bb4507a200268a66d7b545b3ce90c47f`.
 
 2 schemas:
 
@@ -2076,7 +2120,7 @@ License detected from `LICENSE` at commit `6c52343d434f0788624cef54529d844503263
 
 ### GitHub repository `mgantlett/nomos` (Apache-2.0)
 
-License detected from `LICENSE` at commit `434f24f3fd4e91aeadca2aba0cc43aa2cb1795fc` with the notice file `NOTICE`.
+License detected from `LICENSE` at commit `5db0746d72e41d38fb6c7a2b7a4b1094909ac8a6` with the notice file `NOTICE`.
 
 1 schema:
 
@@ -2216,7 +2260,7 @@ License detected from `LICENSE` at commit `02e51c74857608c8d30af2282e7aa42146a57
 
 ### GitHub repository `nodejsmith/hassette` (MIT)
 
-License detected from `LICENSE` at commit `21f6b6a78d744d6fca5197b6f7147aa594ad4b9b`.
+License detected from `LICENSE` at commit `0c22908079f4b6a89dd6a910f9f9a41c8ebb7b7e`.
 
 1 schema:
 
@@ -2326,7 +2370,7 @@ License detected from `LICENSE` at commit `f724e228b38d495142a679c555ae8814a13c9
 
 ### GitHub repository `oxc-project/oxc` (MIT)
 
-License detected from `LICENSE` at commit `519e9a0d0790262862fa0c258050f8a7f1934877` and `LICENSE` at commit `b06a0383f98ef234f8006bd816edb231a72d8dfb`.
+License detected from `LICENSE` at commit `229173f225bfe205c73e55ce31cad21f9c8fe3ba` and `LICENSE` at commit `519e9a0d0790262862fa0c258050f8a7f1934877`.
 
 2 schemas:
 
@@ -2404,7 +2448,7 @@ License detected from `LICENSE` at commit `07ca43c61f924dede2256fef8c68f8f83f52a
 
 ### GitHub repository `prida-takon/debim` (MIT)
 
-License detected from `LICENSE` at commit `b1cae68c6429443d25433419b757e18b73a1b82b`.
+License detected from `LICENSE` at commit `f29ab91d88146b45bfc3c19fed7d9e92f7439d34`.
 
 1 schema:
 
@@ -2468,7 +2512,7 @@ License detected from `LICENSE` at commit `b834f2b1eb7faabefa916ba9ec6cc5539ec00
 
 ### GitHub repository `ray-project/ray` (Apache-2.0)
 
-License detected from `LICENSE` at commit `aa00fdbb6c64a358f19e2f523068d612b19874de`.
+License detected from `LICENSE` at commit `0095c4131583854d353c289839833f6f6a70002d`.
 
 1 schema:
 
@@ -2484,7 +2528,7 @@ License detected from `LICENSE` at commit `ba0ae7a97f1f0b2ec5f4f3a71db6ad783108e
 
 ### GitHub repository `reasoning-formats/reasoning-formats` (Apache-2.0)
 
-License detected from `LICENSE` at commit `2d39ef4fc6e1f9057a414b95803b7c78a491282c`.
+License detected from `LICENSE` at commit `54ef4221bcbf3de2a71f75954e1b4f3cec2f71a5`.
 
 2 schemas:
 
@@ -2586,7 +2630,7 @@ License detected from `LICENSE` at commit `f097ef04a5ea299edd82ac2edda176168db4e
 
 ### GitHub repository `shopware/platform` (MIT)
 
-License detected from `LICENSE` at commit `46664346f3cf4f6da09fedc3ac3562444b273614`.
+License detected from `LICENSE` at commit `c0c0bb1d7b76aa98f747198c462c4c9e424fa6f9`.
 
 1 schema:
 
@@ -2626,7 +2670,7 @@ License detected from `LICENSE` at commit `d7414127c931a3b6095017bcf95e44d0e6179
 
 ### GitHub repository `slackapi/manifest-schema` (MIT)
 
-License detected from `LICENSE` at commit `c0d9159621e7cf6221e1068a73c76e0f34749949` and `LICENSE` at commit `c6e2ad65d0ff8cf42da2d900b07ac0a1ab412bfd`.
+License detected from `LICENSE` at commit `8807eea251365760d269befe9c9fe24eb0cded70`.
 
 1 schema:
 
@@ -2727,6 +2771,14 @@ License detected from `LICENSE` at commit `bd50e3619c7121f28ed71f4923233b3c8319a
 - `requirement`
 - `source`
 
+### GitHub repository `stackrox/kube-linter` (Apache-2.0)
+
+License detected from `LICENSE` at commit `b4f154933c2d799bfdd2ba9c6a1c1817e04b3f14`.
+
+1 schema:
+
+- `kube-lint-config`
+
 ### GitHub repository `statelyai/xstate` (MIT)
 
 License detected from `LICENSE` at commit `fbee62e7c1586315ed478c2fedf530d7e0ff5a3e`.
@@ -2753,7 +2805,7 @@ License detected from `LICENSE` at commit `987e53810f64660ba56af0e23c5c27185bf44
 
 ### GitHub repository `stryker-mutator/stryker` (Apache-2.0)
 
-License detected from `LICENSE` at commit `c931a93237816901f1e9f48da411170beeb3dfca`.
+License detected from `LICENSE` at commit `1ac168c7e76901e1ef7b0b8afc8e31e3e53b4e9c`.
 
 1 schema:
 
@@ -2761,7 +2813,7 @@ License detected from `LICENSE` at commit `c931a93237816901f1e9f48da411170beeb3d
 
 ### GitHub repository `supernovae-st/nika-spec` (Apache-2.0)
 
-License detected from `LICENSE` at commit `c795ee664dfe302826262d4a181e1daf9b29bdee`.
+License detected from `LICENSE` at commit `80e8c69509497c90e0d9b71f86c55da3027e6508`.
 
 1 schema:
 
@@ -2804,7 +2856,7 @@ License detected from `LICENSE` at commit `e9657492bfcffde29d2e0cb1ec9d7b0355aee
 
 ### GitHub repository `tektronix/tm_devices` (Apache-2.0)
 
-License detected from `LICENSE.md` at commit `b43f3cde303c318f7acb138236e4bf30b69de918`.
+License detected from `LICENSE.md` at commit `7e55bb00bc1e105270e6b32420398482251e3982`.
 
 1 schema:
 
@@ -2876,7 +2928,7 @@ License detected from `LICENSE` at commit `b15074c8a4afbb74af120ea2db360f178f3fd
 
 ### GitHub repository `transcend-io/tools` (Apache-2.0)
 
-License detected from `LICENSE` at commit `e087ac3b6c2551536f16db4134cdc401976845d9`.
+License detected from `LICENSE` at commit `b4c3fafd16479dea1be47a8f2ded3b674625b368`.
 
 1 schema:
 
@@ -2963,6 +3015,14 @@ License detected from `LICENSE` at commit `8feea15c3a84d4261887f5c7e0cbb74909f1c
 - `v6.4.0`
 - `v6.4.3`
 
+### GitHub repository `vidispine/hull` (Apache-2.0)
+
+License detected from `LICENSE` at commit `93d6be4ed642616e3c275a9e0311d32528fcb80b`.
+
+1 schema:
+
+- `values-github-com`
+
 ### GitHub repository `webcomponents/custom-elements-manifest` (BSD-3-Clause)
 
 License detected from `LICENSE` at commit `d2f79f0d22c4d48a68628cf867c2319576ffc5d2`.
@@ -2998,7 +3058,7 @@ License detected from `LICENSE` at commit `2c1a483c612a6ddde8cdc2e626748e52a2386
 
 ### GitHub repository `woodruffw/zizmor` (MIT)
 
-License detected from `LICENSE` at commit `16c4859553a1815178301b33b274009ce2ef0ed8`.
+License detected from `LICENSE` at commit `e861826137568f6c76fc89d1a5f55e520f47d6bd`.
 
 1 schema:
 
@@ -3006,7 +3066,7 @@ License detected from `LICENSE` at commit `16c4859553a1815178301b33b274009ce2ef0
 
 ### GitHub repository `wp-cli/wp-cli` (MIT)
 
-License detected from `LICENSE` at commit `760208e896455c4991af672731ae4ae6df107d63`.
+License detected from `LICENSE` at commit `6044dde57f838449207807de33a60a18952aa2a5`.
 
 1 schema:
 
