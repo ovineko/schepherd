@@ -105,9 +105,12 @@ func (r *Repo) FetchTo(ctx context.Context, desc ocispec.Descriptor, w io.Writer
 	verifier := content.NewVerifyReader(rc, desc)
 	sink := &errorRecordingWriter{w: w}
 
-	if _, err := io.Copy(sink, verifier); err != nil {
+	if n, err := io.Copy(sink, verifier); err != nil {
 		if sink.err != nil {
 			return fault.Wrap(fault.Internal, sink.err, "%s: write", op)
+		}
+		if desc.MediaType == ocispec.MediaTypeImageManifest && errors.Is(err, io.ErrUnexpectedEOF) && n < desc.Size {
+			return fault.Wrap(fault.Integrity, err, "%s: content ended after %d of %d bytes", op, n, desc.Size)
 		}
 
 		return r.classify(err, op)
