@@ -15,7 +15,7 @@ import (
 	"testing"
 
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
 
 	"github.com/ovineko/schepherd/internal/fault"
 )

@@ -1,11 +1,12 @@
 allowBuilds:
   esbuild: false
+  pnpm: true
 audit:
   level: high
 autoInstallPeers: true
 blockExoticSubdeps: true
 catalog:
-  "@shibanet0/datamitsu-config": 0.6.3
+  "@shibanet0/datamitsu-config": 0.8.0
 dangerouslyAllowAllBuilds: false
 dedupeDirectDeps: true
 dedupePeerDependents: true

@@ -13,10 +13,10 @@ import (
 	"slices"
 	"strings"
 
-	"oras.land/oras-go/v2/content"
-	"oras.land/oras-go/v2/errdef"
-	"oras.land/oras-go/v2/registry/remote/auth"
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/content"
+	"github.com/oras-project/oras-go/v3/errdef"
+	"github.com/oras-project/oras-go/v3/registry/remote/auth"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
 
 	"github.com/ovineko/schepherd/internal/fault"
 )
@@ -128,11 +128,12 @@ func describe(err error, host string) (fault.Kind, string) {
 	return describeTransport(err, host)
 }
 
-// ORAS v2.6.2 reports a response whose Docker-Content-Digest or
+// ORAS reports a response whose Docker-Content-Digest or
 // Content-Length contradicts the requested descriptor as an untyped error,
 // so the message is the only signal. TestClassifyORASMismatch pins it.
 var descriptorMismatchMessages = []string{
 	"invalid response; digest mismatch",
+	"digest mismatch in Docker-Content-Digest",
 	": mismatch Content-Length",
 }
 

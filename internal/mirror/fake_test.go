@@ -16,8 +16,8 @@ import (
 	"testing"
 	"time"
 
-	"oras.land/oras-go/v2/registry/remote/errcode"
-	"oras.land/oras-go/v2/registry/remote/retry"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/registry/remote/retry"
 
 	"github.com/ovineko/schepherd/internal/digest"
 	"github.com/ovineko/schepherd/internal/registry"

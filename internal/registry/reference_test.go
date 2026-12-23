@@ -48,7 +48,7 @@ func TestParseRepository(t *testing.T) {
 		{"ghcr.io", "missing registry or repository"},
 		{"ghcr.io/", "invalid repository"},
 		{"ghcr.io/org/schemas:1", "must not include a tag or digest"},
-		{"ghcr.io/org/schemas:", "must not include a tag or digest"},
+		{"ghcr.io/org/schemas:", "invalid reference"},
 		{"ghcr.io/org/schemas@" + testDigest, "must not include a tag or digest"},
 		{"ghcr.io/Org/schemas", "upper-case"},
 		{"GHCR.io/org/schemas", "upper-case letters are not allowed; registry hosts and repository paths must be lower case"},

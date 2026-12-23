@@ -12,8 +12,7 @@ import (
 	"sync"
 	"testing"
 
-	"oras.land/oras-go/v2/registry/remote/auth"
-	"oras.land/oras-go/v2/registry/remote/credentials"
+	"github.com/oras-project/oras-go/v3/registry/remote/credentials"
 )
 
 func buildHelper(t *testing.T) (dir, bin string) {
@@ -114,15 +113,15 @@ func TestORASNativeStore(t *testing.T) {
 	ctx := context.Background()
 	store := credentials.NewNativeStore("e2e")
 
-	if cred, err := store.Get(ctx, testServer); err != nil || cred != (auth.Credential{Username: "tester", Password: testSecret}) {
+	if cred, err := store.Get(ctx, testServer); err != nil || cred != (credentials.Credential{Username: "tester", Password: testSecret}) {
 		t.Fatalf("get: %+v, %v", cred, err)
 	}
 
-	if cred, err := store.Get(ctx, "registry.test"); err != nil || cred != auth.EmptyCredential {
+	if cred, err := store.Get(ctx, "registry.test"); err != nil || cred != credentials.EmptyCredential {
 		t.Fatalf("get of an unknown server: %+v, %v", cred, err)
 	}
 
-	if err := store.Put(ctx, testServer, auth.Credential{Username: "u", Password: "p"}); err == nil {
+	if err := store.Put(ctx, testServer, credentials.Credential{Username: "u", Password: "p"}); err == nil {
 		t.Fatal("store must fail: the helper only answers get")
 	}
 

@@ -21,6 +21,8 @@ var acceptedLicenses = []string{"Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "M
 // goYAMLCombinedLicenseHash pins the normalized reviewed license text in go.yaml.in/yaml/v3 v3.0.5.
 const goYAMLCombinedLicenseHash = "324926617f47a0cabd01eb385ae3bb7f7007b1ff0d3314461521f78c91dcac4a"
 
+const circlCombinedBSDLicenseHash = "b0da1764fe4d13d610b695536fc3f2ebc362482d053a1cd258e36975bc6b97a7"
+
 // goPatents is licensecheck's identifier of the Go project's PATENTS file.
 const goPatents = "GooglePatentsFile"
 
@@ -48,6 +50,9 @@ func identify(text string) (string, error) {
 	hash := sha256.Sum256(data)
 	if hex.EncodeToString(hash[:]) == goYAMLCombinedLicenseHash {
 		return "MIT AND Apache-2.0", nil
+	}
+	if hex.EncodeToString(hash[:]) == circlCombinedBSDLicenseHash {
+		return "BSD-3-Clause", nil
 	}
 
 	if strings.TrimSpace(text) == "" {

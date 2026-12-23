@@ -15,11 +15,12 @@ import (
 	"strings"
 	"sync"
 
-	"oras.land/oras-go/v2/registry"
-	"oras.land/oras-go/v2/registry/remote"
-	"oras.land/oras-go/v2/registry/remote/auth"
-	"oras.land/oras-go/v2/registry/remote/credentials"
-	"oras.land/oras-go/v2/registry/remote/retry"
+	"github.com/oras-project/oras-go/v3/registry/remote"
+	"github.com/oras-project/oras-go/v3/registry/remote/auth"
+	"github.com/oras-project/oras-go/v3/registry/remote/config"
+	"github.com/oras-project/oras-go/v3/registry/remote/credentials"
+	"github.com/oras-project/oras-go/v3/registry/remote/properties"
+	"github.com/oras-project/oras-go/v3/registry/remote/retry"
 
 	"github.com/ovineko/schepherd/internal/buildinfo"
 	"github.com/ovineko/schepherd/internal/fault"
@@ -117,11 +118,14 @@ func (c *Client) Open(repo Repository) (*Repo, error) {
 	}
 
 	target := &remote.Repository{
-		Client:           client,
-		Reference:        registry.Reference{Registry: repo.Host, Repository: repo.Path},
-		PlainHTTP:        cfg.PlainHTTP,
-		MaxMetadataBytes: c.opts.MaxManifestBytes,
-		TagListMaxPages:  maxTagPages,
+		Registry: &remote.Registry{
+			Client:           client,
+			Reference:        properties.Reference{Registry: repo.Host},
+			PlainHTTP:        cfg.PlainHTTP,
+			MaxMetadataBytes: c.opts.MaxManifestBytes,
+			TagListMaxPages:  maxTagPages,
+		},
+		RepositoryName: repo.Path,
 	}
 
 	return &Repo{name: repo, target: target, maxManifestBytes: c.opts.MaxManifestBytes}, nil
@@ -170,10 +174,10 @@ func (c *Client) authClient(key, host string, cfg HostConfig) (*auth.Client, err
 	}
 
 	client := &auth.Client{
-		Client:     httpClient,
-		Header:     http.Header{"User-Agent": {c.opts.UserAgent}},
-		Cache:      auth.NewCache(),
-		Credential: credentialFunc(host, cfg.CredentialsFile),
+		Client:         httpClient,
+		Header:         http.Header{"User-Agent": {c.opts.UserAgent}},
+		Cache:          auth.NewCache(),
+		CredentialFunc: credentialFunc(host, cfg.CredentialsFile),
 	}
 	c.hosts[key] = client
 
@@ -231,7 +235,7 @@ func loadCAFile(host, path string) (*x509.CertPool, error) {
 // drops Authorization from every hop outside the origin of the first request.
 // The refusal names the target without its query, which may be a signature.
 //
-// The last rule closes a gap between net/http and ORAS v2.6.2: net/http copies
+// The last rule closes a gap between net/http and ORAS: net/http copies
 // the first request's Authorization to each hop whose hostname equals or is a
 // subdomain of the first one, ignoring the port, while ORAS only strips it
 // when a hop leaves the origin of the hop before. A second redirect inside a
@@ -277,32 +281,32 @@ func origin(u *url.URL) string {
 // as a redirect target, gets none. The store is created on the first
 // authentication challenge, so no credential file is read and no helper runs
 // for registries that never answer 401.
-func credentialFunc(host, credentialsFile string) auth.CredentialFunc {
-	target := registry.Reference{Registry: host}.Host()
+func credentialFunc(host, credentialsFile string) credentials.CredentialFunc {
+	target := properties.Reference{Registry: host}.Host()
 	store := sync.OnceValues(func() (credentials.Store, error) {
 		return openCredentialStore(host, credentialsFile)
 	})
 
-	return func(ctx context.Context, hostport string) (auth.Credential, error) {
-		if hostport != target {
-			return auth.EmptyCredential, nil
+	return func(ctx context.Context, resource properties.Resource) (credentials.Credential, error) {
+		if resource.Host() != target {
+			return credentials.EmptyCredential, nil
 		}
 
 		s, err := store()
 		if err != nil {
-			return auth.EmptyCredential, err
+			return credentials.EmptyCredential, err
 		}
 
-		cred, err := credentials.Credential(s)(ctx, hostport)
+		cred, err := s.Get(ctx, resource.Host())
 		if err != nil {
-			return auth.EmptyCredential, credentialLookupError(ctx, host, credentialsFile, err)
+			return credentials.EmptyCredential, credentialLookupError(ctx, host, credentialsFile, err)
 		}
 
 		return cred, nil
 	}
 }
 
-// ORAS v2.6.2 keeps ErrInvalidConfigFormat in an internal package, so its
+// ORAS keeps ErrInvalidConfigFormat in an internal package, so its
 // text is the only way to tell a malformed entry from a failing helper.
 // TestBasicAuth pins it.
 const invalidConfigFormat = "invalid config format"
@@ -322,7 +326,7 @@ func credentialLookupError(ctx context.Context, host, credentialsFile string, er
 	}
 
 	for cause := err; cause != nil; cause = errors.Unwrap(cause) {
-		if cause.Error() == invalidConfigFormat {
+		if errors.Is(err, config.ErrInvalidConfigFormat) || strings.Contains(err.Error(), invalidConfigFormat) || strings.Contains(err.Error(), "failed to decode auth field") {
 			return fault.New(fault.Usage, "the credentials for registry %s in %s are malformed", host, source)
 		}
 	}

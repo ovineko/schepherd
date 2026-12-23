@@ -11,10 +11,10 @@ import (
 	"slices"
 
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/content"
-	"oras.land/oras-go/v2/errdef"
-	"oras.land/oras-go/v2/registry/remote"
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/content"
+	"github.com/oras-project/oras-go/v3/errdef"
+	"github.com/oras-project/oras-go/v3/registry/remote"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
 
 	"github.com/ovineko/schepherd/internal/digest"
 	"github.com/ovineko/schepherd/internal/fault"
@@ -295,8 +295,8 @@ func (r *Repo) isMissingRepository(err error) bool {
 		return false
 	}
 
-	ref := r.target.Reference
-	if resp.URL.Host != ref.Host() || resp.URL.Path != "/v2/"+ref.Repository+"/tags/list" {
+	ref := r.target.Reference()
+	if resp.URL.Host != ref.Host() || resp.URL.Path != "/v2/"+r.target.RepositoryName+"/tags/list" {
 		return false
 	}
 

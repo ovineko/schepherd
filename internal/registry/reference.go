@@ -16,7 +16,7 @@ import (
 	"strconv"
 	"strings"
 
-	"oras.land/oras-go/v2/registry"
+	"github.com/oras-project/oras-go/v3/registry/remote/properties"
 
 	"github.com/ovineko/schepherd/internal/digest"
 	"github.com/ovineko/schepherd/internal/fault"
@@ -144,7 +144,7 @@ func ValidateHost(host string) error {
 		}
 	}
 
-	if err := (registry.Reference{Registry: host}).ValidateRegistry(); err != nil {
+	if err := (properties.Reference{Registry: host}).ValidateRegistry(); err != nil {
 		return fmt.Errorf("%w %q: %w", ErrInvalidHost, host, err)
 	}
 
@@ -154,7 +154,7 @@ func ValidateHost(host string) error {
 // ValidatePath accepts exactly the repository paths ParseRepository accepts:
 // lower-case components separated by "/".
 func ValidatePath(path string) error {
-	if err := (registry.Reference{Repository: path}).ValidateRepository(); err != nil {
+	if err := (properties.Reference{Repository: path}).ValidateRepository(); err != nil {
 		return fmt.Errorf("%w", err)
 	}
 
@@ -171,12 +171,12 @@ func parseRepository(s string) (Repository, error) {
 		return Repository{}, err
 	}
 
-	ref, err := registry.ParseReference(s)
+	ref, err := properties.NewReference(s)
 	if err != nil {
 		return Repository{}, fmt.Errorf("%w", err)
 	}
 
-	if ref.Reference != "" || ref.Registry+"/"+ref.Repository != s {
+	if ref.GetReference() != "" || ref.Registry+"/"+ref.Repository != s {
 		return Repository{}, errors.New("a repository must not include a tag or digest")
 	}
 
@@ -184,8 +184,8 @@ func parseRepository(s string) (Repository, error) {
 }
 
 func validateTag(repo Repository, tag string) error {
-	ref := registry.Reference{Registry: repo.Host, Repository: repo.Path, Reference: tag}
-	if err := ref.ValidateReferenceAsTag(); err != nil {
+	ref := properties.Reference{Registry: repo.Host, Repository: repo.Path, Tag: tag}
+	if err := ref.ValidateTag(); err != nil {
 		return fmt.Errorf("%w", err)
 	}
 
