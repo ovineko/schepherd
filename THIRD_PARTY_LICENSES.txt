@@ -18,7 +18,7 @@ Components:
   github.com/BurntSushi/toml v1.6.0
   github.com/ProtonMail/go-crypto v1.5.2
   github.com/bmatcuk/doublestar/v4 v4.10.7
-  github.com/cloudflare/circl v1.6.3
+  github.com/cloudflare/circl v1.6.5
   github.com/inconshreveable/mousetrap v1.1.0 (windows/amd64, windows/arm64 only)
   github.com/opencontainers/go-digest v1.0.0
   github.com/opencontainers/image-spec v1.1.1
@@ -216,7 +216,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-github.com/cloudflare/circl v1.6.3
+github.com/cloudflare/circl v1.6.5
 Linked into: all release targets
 File: LICENSE
 ================================================================================

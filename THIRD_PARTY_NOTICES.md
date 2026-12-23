@@ -31,7 +31,7 @@ Release targets: darwin/amd64, darwin/arm64, linux/amd64, linux/arm64, windows/a
 | `github.com/BurntSushi/toml`                                 | v1.6.0   | MIT                |
 | `github.com/ProtonMail/go-crypto`                            | v1.5.2   | BSD-3-Clause       |
 | `github.com/bmatcuk/doublestar/v4`                           | v4.10.7  | MIT                |
-| `github.com/cloudflare/circl`                                | v1.6.3   | BSD-3-Clause       |
+| `github.com/cloudflare/circl`                                | v1.6.5   | BSD-3-Clause       |
 | `github.com/inconshreveable/mousetrap` (Windows builds only) | v1.1.0   | Apache-2.0         |
 | `github.com/opencontainers/go-digest`                        | v1.0.0   | Apache-2.0         |
 | `github.com/opencontainers/image-spec`                       | v1.1.1   | Apache-2.0         |
