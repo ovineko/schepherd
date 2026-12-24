@@ -6,7 +6,7 @@
 # The Python jsonschema package installs a deprecated CLI of the same name,
 # so the Sourcemeta binary is placed in /usr/local/bin, which comes first on
 # PATH, and the virtual environment's bin directory comes after it.
-# droast global ignore=DF012,DF022 reason="a one-shot validator image runs no network service to health-check or expose" expires=2026-12-20
+# droast global ignore=DF012,DF022 reason="a one-shot validator image runs no network service to health-check or expose" expires=2027-03-23
 FROM python:3.14-slim@sha256:caaf356f40667c496d405780745b9ac25771c189a51dfcc42430d531ea09f8a2 AS build
 
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \

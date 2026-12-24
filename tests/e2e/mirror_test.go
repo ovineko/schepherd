@@ -17,7 +17,7 @@ import (
 	"testing"
 	"time"
 
-	"oras.land/oras-go/v2"
+	"github.com/oras-project/oras-go/v3"
 
 	"github.com/ovineko/schepherd/tests/e2e/regproxy"
 )

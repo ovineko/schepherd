@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
 )
 
 // Registries answer blob and manifest downloads with a redirect to a storage

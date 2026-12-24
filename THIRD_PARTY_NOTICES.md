@@ -27,19 +27,24 @@ Release targets: darwin/amd64, darwin/arm64, linux/amd64, linux/arm64, windows/a
 
 | Module                                                       | Version  | License            |
 | ------------------------------------------------------------ | -------- | ------------------ |
-| Go standard library                                          | go1.27.3 | BSD-3-Clause       |
-| `github.com/bmatcuk/doublestar/v4`                           | v4.10.2  | MIT                |
+| Go standard library                                          | go1.27.5 | BSD-3-Clause       |
+| `github.com/BurntSushi/toml`                                 | v1.6.0   | MIT                |
+| `github.com/ProtonMail/go-crypto`                            | v1.5.2   | BSD-3-Clause       |
+| `github.com/bmatcuk/doublestar/v4`                           | v4.10.7  | MIT                |
+| `github.com/cloudflare/circl`                                | v1.6.5   | BSD-3-Clause       |
 | `github.com/inconshreveable/mousetrap` (Windows builds only) | v1.1.0   | Apache-2.0         |
 | `github.com/opencontainers/go-digest`                        | v1.0.0   | Apache-2.0         |
 | `github.com/opencontainers/image-spec`                       | v1.1.1   | Apache-2.0         |
+| `github.com/oras-project/oras-go/v3`                         | v3.1.0   | Apache-2.0         |
 | `github.com/pelletier/go-toml/v2`                            | v2.4.3   | MIT                |
 | `github.com/spf13/cobra`                                     | v1.10.2  | Apache-2.0         |
-| `github.com/spf13/pflag`                                     | v1.0.10  | BSD-3-Clause       |
-| `go.yaml.in/yaml/v3`                                         | v3.0.5   | MIT AND Apache-2.0 |
-| `golang.org/x/mod`                                           | v0.41.0  | BSD-3-Clause       |
-| `golang.org/x/sync`                                          | v0.24.0  | BSD-3-Clause       |
-| `golang.org/x/sys`                                           | v0.49.0  | BSD-3-Clause       |
-| `oras.land/oras-go/v2`                                       | v2.6.2   | Apache-2.0         |
+| `github.com/spf13/pflag`                                     | v1.1.0   | BSD-3-Clause       |
+| `go.yaml.in/yaml/v3`                                         | v3.0.6   | MIT AND Apache-2.0 |
+| `golang.org/x/crypto`                                        | v0.62.0  | BSD-3-Clause       |
+| `golang.org/x/mod`                                           | v0.44.0  | BSD-3-Clause       |
+| `golang.org/x/sync`                                          | v0.25.0  | BSD-3-Clause       |
+| `golang.org/x/sys`                                           | v0.51.0  | BSD-3-Clause       |
+| `gopkg.in/yaml.v3`                                           | v3.0.1   | MIT AND Apache-2.0 |
 
 The client contains no JSON Schema engine and no schema content.
 

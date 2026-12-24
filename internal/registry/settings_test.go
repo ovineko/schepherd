@@ -11,7 +11,7 @@ import (
 	"testing"
 
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
 )
 
 // repoRouter serves several single-repository fakes from one host.
@@ -75,17 +75,17 @@ func TestRepositoriesOnOneHostUseTheirOwnSettings(t *testing.T) {
 	b := mustOpen(t, client, host, "org-b/schemas")
 	other := mustOpen(t, client, host, "org-c/schemas")
 
-	if a1.Target().Client != a2.Target().Client {
+	if a1.Target().Registry.Client != a2.Target().Registry.Client {
 		t.Error("repositories under one entry do not share the authentication client")
 	}
 
-	if a1.Target().Client == b.Target().Client || a1.Target().Client == other.Target().Client || b.Target().Client == other.Target().Client {
+	if a1.Target().Registry.Client == b.Target().Registry.Client || a1.Target().Registry.Client == other.Target().Registry.Client || b.Target().Registry.Client == other.Target().Registry.Client {
 		t.Error("repositories under different entries of one host share the authentication client")
 	}
 
-	if !a1.Target().PlainHTTP || !b.Target().PlainHTTP || other.Target().PlainHTTP {
+	if !a1.Target().Registry.PlainHTTP || !b.Target().Registry.PlainHTTP || other.Target().Registry.PlainHTTP {
 		t.Errorf("plain_http = %v %v %v, want only the org-a and org-b entries to allow it",
-			a1.Target().PlainHTTP, b.Target().PlainHTTP, other.Target().PlainHTTP)
+			a1.Target().Registry.PlainHTTP, b.Target().Registry.PlainHTTP, other.Target().Registry.PlainHTTP)
 	}
 }
 

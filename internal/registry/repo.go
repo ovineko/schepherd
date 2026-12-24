@@ -11,10 +11,10 @@ import (
 	"slices"
 
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/content"
-	"oras.land/oras-go/v2/errdef"
-	"oras.land/oras-go/v2/registry/remote"
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/content"
+	"github.com/oras-project/oras-go/v3/errdef"
+	"github.com/oras-project/oras-go/v3/registry/remote"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
 
 	"github.com/ovineko/schepherd/internal/digest"
 	"github.com/ovineko/schepherd/internal/fault"
@@ -105,9 +105,12 @@ func (r *Repo) FetchTo(ctx context.Context, desc ocispec.Descriptor, w io.Writer
 	verifier := content.NewVerifyReader(rc, desc)
 	sink := &errorRecordingWriter{w: w}
 
-	if _, err := io.Copy(sink, verifier); err != nil {
+	if n, err := io.Copy(sink, verifier); err != nil {
 		if sink.err != nil {
 			return fault.Wrap(fault.Internal, sink.err, "%s: write", op)
+		}
+		if desc.MediaType == ocispec.MediaTypeImageManifest && errors.Is(err, io.ErrUnexpectedEOF) && n < desc.Size {
+			return fault.Wrap(fault.Integrity, err, "%s: content ended after %d of %d bytes", op, n, desc.Size)
 		}
 
 		return r.classify(err, op)
@@ -295,8 +298,8 @@ func (r *Repo) isMissingRepository(err error) bool {
 		return false
 	}
 
-	ref := r.target.Reference
-	if resp.URL.Host != ref.Host() || resp.URL.Path != "/v2/"+ref.Repository+"/tags/list" {
+	ref := r.target.Reference()
+	if resp.URL.Host != ref.Host() || resp.URL.Path != "/v2/"+r.target.RepositoryName+"/tags/list" {
 		return false
 	}
 

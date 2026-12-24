@@ -16,8 +16,9 @@ import (
 	"time"
 
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/registry/remote/auth"
-	"oras.land/oras-go/v2/registry/remote/retry"
+	"github.com/oras-project/oras-go/v3/registry/remote/credentials"
+	"github.com/oras-project/oras-go/v3/registry/remote/properties"
+	"github.com/oras-project/oras-go/v3/registry/remote/retry"
 
 	"github.com/ovineko/schepherd/internal/fault"
 )
@@ -394,18 +395,18 @@ func TestCredentialFuncIgnoresOtherHosts(t *testing.T) {
 	credential := credentialFunc("registry.example", path)
 	ctx := context.Background()
 
-	got, err := credential(ctx, "other.example")
-	if err != nil || got != auth.EmptyCredential {
+	got, err := credential(ctx, properties.Resource{Registry: "other.example"})
+	if err != nil || got != credentials.EmptyCredential {
 		t.Errorf("credential for another host = %+v, %v; want none", got, err)
 	}
 
-	got, err = credential(ctx, "registry.example")
+	got, err = credential(ctx, properties.Resource{Registry: "registry.example"})
 	if err != nil || got.Username != "user" || got.Password != "secret" {
 		t.Errorf("credential for its own host = %+v, %v", got, err)
 	}
 
 	docker := credentialFunc("docker.io", path)
-	if got, err := docker(ctx, "docker.io"); err != nil || got != auth.EmptyCredential {
+	if got, err := docker(ctx, properties.Resource{Registry: "docker.io"}); err != nil || got != credentials.EmptyCredential {
 		t.Errorf("docker.io credential requested as docker.io = %+v, %v; ORAS asks for registry-1.docker.io", got, err)
 	}
 }
@@ -580,11 +581,11 @@ func TestHostClientsAreShared(t *testing.T) {
 	second := mustOpen(t, client, "registry.example", "b")
 	third := mustOpen(t, client, "other.example", "a")
 
-	if first.Target().Client != second.Target().Client {
+	if first.Target().Registry.Client != second.Target().Registry.Client {
 		t.Error("repositories on one host do not share the authentication client")
 	}
 
-	if first.Target().Client == third.Target().Client {
+	if first.Target().Registry.Client == third.Target().Registry.Client {
 		t.Error("repositories on different hosts share the authentication client")
 	}
 
@@ -592,7 +593,7 @@ func TestHostClientsAreShared(t *testing.T) {
 		t.Errorf("Name = %+v", first.Name())
 	}
 
-	if first.Target().PlainHTTP {
+	if first.Target().Registry.PlainHTTP {
 		t.Error("PlainHTTP enabled without configuration")
 	}
 }

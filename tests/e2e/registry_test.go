@@ -24,8 +24,9 @@ import (
 
 	"github.com/opencontainers/go-digest"
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/registry/remote"
-	"oras.land/oras-go/v2/registry/remote/auth"
+	"github.com/oras-project/oras-go/v3/registry/remote"
+	"github.com/oras-project/oras-go/v3/registry/remote/auth"
+	"github.com/oras-project/oras-go/v3/registry/remote/credentials"
 
 	"github.com/ovineko/schepherd/tests/e2e/regproxy"
 )
@@ -544,14 +545,14 @@ func (r *registry) orasRepository(t *testing.T, repo string) *remote.Repository 
 		t.Fatalf("repository %s: %v", repo, err)
 	}
 
-	target.PlainHTTP = !r.tls
+	target.Registry.PlainHTTP = !r.tls
 	client := &auth.Client{Client: r.httpClient(), Cache: auth.NewCache()}
 
 	if r.tls {
-		client.Credential = auth.StaticCredential(r.Host(), auth.Credential{Username: r.user.Username, Password: r.user.Password})
+		client.CredentialFunc = credentials.StaticCredentialFunc(r.Host(), credentials.Credential{Username: r.user.Username, Password: r.user.Password})
 	}
 
-	target.Client = client
+	target.Registry.Client = client
 
 	return target
 }

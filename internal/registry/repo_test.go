@@ -14,10 +14,10 @@ import (
 
 	godigest "github.com/opencontainers/go-digest"
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
-	"oras.land/oras-go/v2/errdef"
-	"oras.land/oras-go/v2/registry"
-	"oras.land/oras-go/v2/registry/remote"
-	"oras.land/oras-go/v2/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/errdef"
+	"github.com/oras-project/oras-go/v3/registry/remote"
+	"github.com/oras-project/oras-go/v3/registry/remote/errcode"
+	"github.com/oras-project/oras-go/v3/registry/remote/properties"
 
 	"github.com/ovineko/schepherd/internal/digest"
 	"github.com/ovineko/schepherd/internal/fault"
@@ -108,7 +108,7 @@ func TestFetchManifestByDigest(t *testing.T) {
 				return f.addManifest(ocispec.MediaTypeImageManifest, manifest).Digest.String()
 			},
 			wantKind:  fault.Integrity,
-			fragments: []string{"does not match the requested descriptor"},
+			fragments: []string{"content does not match its descriptor"},
 		},
 		{
 			name: "declared size above the limit",
@@ -584,7 +584,7 @@ func TestTokenServiceFailureIsNotAMissingTag(t *testing.T) {
 
 func TestTagsTreatsOnlyTheTagListAsTheRepository(t *testing.T) {
 	repo := &Repo{name: Repository{Host: "registry.example", Path: "org/schemas"}}
-	repo.target = &remote.Repository{Reference: registry.Reference{Registry: "registry.example", Repository: "org/schemas"}}
+	repo.target = &remote.Repository{Registry: &remote.Registry{Reference: properties.Reference{Registry: "registry.example"}}, RepositoryName: "org/schemas"}
 
 	response := func(rawURL string, status int, codes ...string) error {
 		u, err := url.Parse(rawURL)
