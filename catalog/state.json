@@ -3,14 +3,14 @@
   "source": {
     "kind": "schemastore",
     "repository": "https://github.com/SchemaStore/schemastore",
-    "commit": "900a72c47bc8fe9ffc26a086242e1400cb0d8e08",
-    "tarballDigest": "sha256:fefef52dc2b31dff31633f33e4eb8d44a4cebced80aca999fcc3942a13dc8203"
+    "commit": "8fcc218aed2d6dce873937c7b43de300403fdaa2",
+    "tarballDigest": "sha256:51c0b7c4599b6f0e2844152f0cad68fb1f411488f6c197cb2dc4481fd850e2ae"
   },
   "recipe": "schepherd-prepare/2+sourcemeta-jsonschema-16.12.0",
   "catalog": {
-    "revision": "20261221.1009",
-    "digest": "sha256:942d97e3b9a77bc43392c378ecdb44fdbdc01ada53c36396a4a8b41f125776af",
-    "size": 170356
+    "revision": "20261228.1055",
+    "digest": "sha256:68e913788aa6c4d39105aaa5f766c8bbc7ebacd5da906cfae50311ae60519dc9",
+    "size": 173722
   },
   "schemas": [
     {
@@ -807,15 +807,15 @@
     },
     {
       "id": "agent-permissions-raw-githubusercontent-com",
-      "contentDigest": "sha256:7e6dc23f037a8f87ed5c358a643a78631de85159a38287e1204e4430832a2860",
+      "contentDigest": "sha256:3f61111cf3c8501148228858f30e7bc3d5bfec8799d611e838894ae636369a68",
       "noticeDigest": "sha256:91e038fc4ceb18d6ceb802419d5267abf55cb80d305b538667f89bca4d86f69e",
       "firstRevision": "20261221.1009",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/ExaDev/agent-permissions/main/agent-permissions.schema.json",
-            "source": "github:exadev/agent-permissions@6013b031ae8bbc9dc3a25f6a02b28b71287e28c9",
+            "source": "github:exadev/agent-permissions@3a869e1de369354184da93e30950fc1c68044cd8",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -825,7 +825,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:8d133c3a6524b0ab5aeabd622f7c448e743ef8d43c5b50e156090ca0f1f3bb72",
+          "digest": "sha256:b7c345fded436facec19f1e45966889fb5a25b2060f3feafd748f5f3945543a1",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -840,7 +840,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/ExaDev/agent-permissions/main/agent-permissions.schema.json",
-          "sourceDigest": "sha256:92292a72cc90a75a48ed8514442f900a35a542df15462043bd1a7379876cfa7e"
+          "sourceDigest": "sha256:f56e613e34fd6272019584c885286229c72532381cc5cedb312667a5bcfeb92e"
         }
       }
     },
@@ -1534,10 +1534,10 @@
     },
     {
       "id": "all-contributors",
-      "contentDigest": "sha256:3c5dd0eeaa5bc830738c4eced2fa28a1eb6be5945a8b6b9fb420db58c19bcd32",
+      "contentDigest": "sha256:6b7495aaea2dcdbf191be3fce0332bfc1a8225d316e885863c9f1a5ae7a32637",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -1545,9 +1545,9 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:118c8714f3d0e732996a76a7afdd9d28fdef5f2f5770862d2c15ec9431547d51",
+          "digest": "sha256:858b9d12ee605929f2537aa836998d02f051b42c7b735937f57c8e250023bc13",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
-          "size": 887
+          "size": 915
         },
         "description": "The configuration file used by the All Contributors CLI and GitHub bot",
         "dialect": "http://json-schema.org/draft-07/schema#",
@@ -1559,7 +1559,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/all-contributors.json",
-          "sourceDigest": "sha256:4df7ade55bb82581f417f4456da7c23e990a15e183dca595268f81b075bc5b6f"
+          "sourceDigest": "sha256:a95fb218ac34709755cb797a43ffb60c667fcf503d015e65417916afc95bc623"
         }
       }
     },
@@ -1885,15 +1885,15 @@
     },
     {
       "id": "ameba.yml",
-      "contentDigest": "sha256:73e8667b52107474a6c38e5d56a5dc8e5402eb00a0714cb32e215db16779d84a",
+      "contentDigest": "sha256:de4d4d0b7565cb240a3ca8cbf0ec6c3c95225a6c619cec919022f76d6779727a",
       "noticeDigest": "sha256:d5ea156f45fa900901b3e0d712cef4d09968ab94d4bf04a7aded3b61502ec54b",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261102.1037",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/crystal-ameba/ameba/master/.ameba.yml.schema.json",
-            "source": "github:crystal-ameba/ameba@eee6aa86071aafe27c0a12bdfb32c3c17bca3e24",
+            "source": "github:crystal-ameba/ameba@e6f6f12ed4afcb87846d70150beca1b56b79da64",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:de81b631309efa239f2934020c4aca2f7fc0b974c42c55e859812c4554414b5f",
@@ -1903,7 +1903,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4417a0af9c91c162daaeb6fe095778f238c745dec34f2a7b248364c8150aa0c4",
+          "digest": "sha256:3b8358e1ccdd19541dae9f18f8a50d4788282c192beecc5ecb0ed824ee161e4a",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -1918,7 +1918,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/crystal-ameba/ameba/master/.ameba.yml.schema.json",
-          "sourceDigest": "sha256:ad080e3a0d4aec3056861c6e9e0e1e985c8a70d34fcd38a2f60d40db21e1ec52"
+          "sourceDigest": "sha256:acdc24573f54e9b676d611287ece98fda6f320de1aba025c0e48ecb052974a6f"
         }
       }
     },
@@ -2259,10 +2259,10 @@
     },
     {
       "id": "apple-app-site-association",
-      "contentDigest": "sha256:8b3f2ba9a7d644c5a21fdc09260bc03c6624852169ba4858c8c0dbb04fa7a3e5",
+      "contentDigest": "sha256:f7ec41ec07762cf122aee7c1fb8463c25218a0ba6cea87a9619dfcd74fb8d566",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -2270,7 +2270,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:82602444fd9f93c272f659a68e2eee6f254dcade77ed2640bfbfd6b5a4d2225c",
+          "digest": "sha256:e47624efb5a3c9339c36b648e8e1e6fd8f605c7ef4b5ccad53f7ca1e431a450c",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 887
         },
@@ -2284,7 +2284,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/apple-app-site-association.json",
-          "sourceDigest": "sha256:f4b8253b9f267442e595c6878cc771f3c7946d2ca0198371430af004ae92e067"
+          "sourceDigest": "sha256:838dcbeff95b89020100913dcdfc64628093a92a9041872163d75d2036c26d15"
         }
       }
     },
@@ -2612,6 +2612,38 @@
       }
     },
     {
+      "id": "arduino-sketch",
+      "contentDigest": "sha256:bf4289c2a516684320e3aec8a4ecf697525469f555d2c8894db56ea7c788e63a",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:3f5047f73275a9572de961766d040fad4078b768ec473639341a6d903a8e11b8",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 915
+        },
+        "description": "Build profiles and default Arduino CLI flags for an Arduino sketch",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "sketch.yaml",
+          "sketch.yml"
+        ],
+        "id": "arduino-sketch",
+        "name": "Arduino sketch project file",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/arduino-sketch.json",
+          "sourceDigest": "sha256:7bfc8a3f6d12441f6eb074a0c4503bdc1523a9d27744a71b53d65c8e79c29bb2"
+        }
+      }
+    },
+    {
       "id": "artifacthub-repo",
       "contentDigest": "sha256:b912f0b0a03ee82e9d12c82d7465bbdd761f1112ceaba797e974aa3f32bed5a1",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
@@ -2649,7 +2681,7 @@
       "firstRevision": "20260929.1809",
       "lastChangedRevision": "20260929.1809",
       "heldSinceRevision": "20261012.1017",
-      "heldReason": "fetch-failed",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "detections": [
           {
@@ -3418,15 +3450,15 @@
     },
     {
       "id": "azure.yaml",
-      "contentDigest": "sha256:85ceac0db972bacea6e14e9158dc0c53e6a30a662a2f4f79076d3085256f63f2",
+      "contentDigest": "sha256:68709226ed4df82133e10c1ab8f4ac012edadcc0c6e64689d42eba5aad1fd1ae",
       "noticeDigest": "sha256:2f45064515c2a29d4ab316cbce26f5b8de6d66dc7df90b0b68ef3af7d370bc8c",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Agent.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3434,7 +3466,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Connection.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3442,7 +3474,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Deployment.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3450,7 +3482,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/FileRef.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3458,7 +3490,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Routine.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3466,7 +3498,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Skill.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3474,7 +3506,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Toolbox.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3482,7 +3514,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/azure.ai.agent.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3490,7 +3522,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/microsoft.foundry.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3498,7 +3530,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.connections/schemas/azure.ai.connection.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3506,7 +3538,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.evaluations/schemas/azure.ai.eval.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3514,7 +3546,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.projects/schemas/azure.ai.project.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3522,7 +3554,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.routines/schemas/azure.ai.routine.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3530,7 +3562,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.skills/schemas/azure.ai.skill.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3538,7 +3570,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.toolboxes/schemas/azure.ai.toolbox.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3546,7 +3578,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json",
-            "source": "github:azure/azure-dev@4e9d37c0f7fcb2d60e3cd0de0f21583d33c2d33c",
+            "source": "github:azure/azure-dev@57df1a3bb7332697aee7ef828921113790d5e36e",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:24341ac14899292f68659fbd52b6dd4453cd1b304f43ef9f9cc4e8aa77e81f51",
@@ -3556,7 +3588,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:14d6b7a5efe34063cde2e026be6394cd3f87247253a79c9f41b3072a8257ae7c",
+          "digest": "sha256:93aab962317103801191c34059df33a9553cf4b7d1b41e60b96cab5370013c94",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -3571,7 +3603,7 @@
         "provenance": {
           "dependencies": [
             {
-              "digest": "sha256:b162aefa2139b8e2d3f6326716523f31b650538cd8432ea1c1bf249a79638d80",
+              "digest": "sha256:567e0b6241bfb7c57c19a93d2b8298b8992ef34e461cc566a5a67b4d87dc7edb",
               "source": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Agent.json"
             },
             {
@@ -3599,7 +3631,7 @@
               "source": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/Toolbox.json"
             },
             {
-              "digest": "sha256:a348ff10d3b2fcf979e5fd1e488829510cf96f142a84d68bb3c6d31a398af723",
+              "digest": "sha256:8a0aeec307abec62431dd7ccfa89f400f6525ec5807d43ffda549da3cc6946fb",
               "source": "https://raw.githubusercontent.com/Azure/azure-dev/main/cli/azd/extensions/azure.ai.agents/schemas/azure.ai.agent.json"
             },
             {
@@ -3672,10 +3704,10 @@
     },
     {
       "id": "backportrc",
-      "contentDigest": "sha256:f56e79b05e5b8507abb17889e1bf802719f7eb3bef95a533eb32afefe58639e0",
+      "contentDigest": "sha256:71f40163f1656b8ecb559522e614997607bf8e4b840fcf8d1dc24e2d1fd36ad1",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -3683,9 +3715,9 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:1dbbd590a34677da15525948f507a4fa8e9b7a288258a4f6ce509022295a13ef",
+          "digest": "sha256:2ac816e8818b597d10eda5eac5669ae6c820dc1c76345e18dec8f3f50c228c7a",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
-          "size": 887
+          "size": 916
         },
         "description": "Backport configuration file",
         "dialect": "http://json-schema.org/draft-07/schema#",
@@ -3697,7 +3729,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/backportrc.json",
-          "sourceDigest": "sha256:3a32a30e60d8818a6d50fdca9fb417c9aaa776ee92655dd75ca3bc460f2a35b0"
+          "sourceDigest": "sha256:0f9094a0db43038b8708fcf3a1b7d8b8becbcec8d13fb93e4f106ddc1c470acb"
         }
       }
     },
@@ -4173,6 +4205,45 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/bmml.json",
           "sourceDigest": "sha256:a7c999ae42a4f86d14f48da2cafdb4123d0eeb353313a2ae592283c3a7aa8ca0"
+        }
+      }
+    },
+    {
+      "id": "bom-composition",
+      "contentDigest": "sha256:52a922eab344ad86e54a065f87d53c0fc09a19140be1605bb9ca1e3a0df9daf8",
+      "noticeDigest": "sha256:a860e99926fe72a6ea421b1d91c2d076a4a63b880ef1bae1a63e6f92d979e219",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/bom-composition.schema.json",
+            "source": "github:presencis-com/bom-schemas@83c347ff25088698863442846c51a5a1422a0506",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:00d633c52f4663d7e4a8bfaa1af8e31dc7c56b292e3ddad82b768e1bf6c6c0b3",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Presencis Quad-BOM Composition Root manifest (presencis-bom-composition-v1)",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "fileMatch": [
+          "*.bom-composition.json",
+          "bom-composition.json"
+        ],
+        "id": "bom-composition",
+        "name": "Presencis BOM Composition",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/bom-composition.schema.json",
+          "sourceDigest": "sha256:66bb1d0be3caae158b7080b8c3aa48fda1fd38a411e71ada358c10a15f97337d"
         }
       }
     },
@@ -4793,10 +4864,10 @@
     },
     {
       "id": "buf.gen",
-      "contentDigest": "sha256:7535a8ee900bb7c4daf9fcd36bafd0b04ceeed3e3cebca7f19998fe7cb6d9e2e",
+      "contentDigest": "sha256:ecab7c218ba520429c62a73c28515b55c4d8e02662b00e6d7c2aeafab4aec35f",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -4804,7 +4875,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:3203b2a3747e021af36caa0983957ca0cb9a7417847a98cdf881324c0e6a4e78",
+          "digest": "sha256:1a8affb139f7f414f8ae295cf04824bb36a060f37ccdae7e2ceba307c579519e",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -4818,7 +4889,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/buf.gen.json",
-          "sourceDigest": "sha256:c7df4920608ec2c759546898ad6b4a5b7bd83953d4c95e9c753f4f718d17eb4b"
+          "sourceDigest": "sha256:1fe88ccac917d9a5839e9997710dfb1b534e7ee59948194a827719e57cb275d9"
         }
       }
     },
@@ -5081,10 +5152,10 @@
     },
     {
       "id": "bunfig",
-      "contentDigest": "sha256:0d13b72359e5600a21a92cd8919cc701d0c29ad65d1f2b8782e6ad54a59b179a",
+      "contentDigest": "sha256:7d287b62905b8112dc2539f34e4d79e72d8f75ec1e395e4afca208a779a4cc6f",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261130.1301",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -5092,9 +5163,9 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:3e71596fe6fd5b285657e1d20fee94b5e002a05ecc27d7832b76ce63f442d407",
+          "digest": "sha256:7d5465aab26a612c15a3c55cd088c002923fd13eeefaeed4c275b9eba3c4d507",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
-          "size": 916
+          "size": 917
         },
         "description": "bunfig.toml file",
         "dialect": "http://json-schema.org/draft-07/schema#",
@@ -5106,7 +5177,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/bunfig.json",
-          "sourceDigest": "sha256:faea77db79f2fd5facfecc4652ba844886231a368164b87972ee1df406a78220"
+          "sourceDigest": "sha256:291ac9b5c2ff73f5f80cc8c2b576fcdced52c2c449218a5c6cb4074fc49e328c"
         }
       }
     },
@@ -5215,15 +5286,15 @@
     },
     {
       "id": "camelyamldsl",
-      "contentDigest": "sha256:57fb4978d6ec638220e8037d685ffe0e9ea4695507d50508790335686c37b13e",
+      "contentDigest": "sha256:a2fc7fa061c33ed589b84f39001279592bdcec51a1647c2deec34a854e51fc3f",
       "noticeDigest": "sha256:0438ad5d15e3379f1a3b231f8c78262cff1858a0f342f294148eb6357b556b94",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/apache/camel/main/dsl/camel-yaml-dsl/camel-yaml-dsl/src/generated/resources/schema/camelYamlDsl.json",
-            "source": "github:apache/camel@7f91656245010eeb34dfddcb09e529c98c7b674e",
+            "source": "github:apache/camel@1123cf384ddd951ba7efdab9d90df20644549efb",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE.txt",
             "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -5235,7 +5306,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:2b9dd1929550e38bff91356f5f6960b0b5d9da6de5ae6f1f73739e4d1fdc54a0",
+          "digest": "sha256:40f27ef4bafdb239fe3785131c02bc6a502c94ebe5354fdb0e2ec785905bac19",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -5252,7 +5323,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/apache/camel/main/dsl/camel-yaml-dsl/camel-yaml-dsl/src/generated/resources/schema/camelYamlDsl.json",
-          "sourceDigest": "sha256:185da347f80a4cdf2058a06ac8bdf0938fec51304d8ec2acef8029ff57c4365f"
+          "sourceDigest": "sha256:d7eae4f532995ea1a827f8c06a0af191d09c546a116a7fa27002bd394790360d"
         }
       }
     },
@@ -5690,6 +5761,8 @@
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261214.1836",
       "lastChangedRevision": "20261214.1836",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -5712,6 +5785,38 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/cfgd-config-0.13.0.json",
+          "sourceDigest": "sha256:a3800f6c10c6732a2111df3a9d8afc1e0ec9f9cdebc265046f0c4af579471ddd"
+        }
+      }
+    },
+    {
+      "id": "cfgd-config-0.13.1",
+      "contentDigest": "sha256:08101e285fd1290fc9dbe8f86827fc60d019b064e6c2f247af3c704d6a57e0af",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:12c72aebacb1e1731b2126fc112e7af0ca322b12d1cce02a728234091d63f9f5",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 917
+        },
+        "description": "cfgd root configuration file (cfgd.yaml)",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "cfgd.yaml",
+          "cfgd.yml"
+        ],
+        "id": "cfgd-config-0.13.1",
+        "name": "cfgd Config",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/cfgd-config-0.13.1.json",
           "sourceDigest": "sha256:a3800f6c10c6732a2111df3a9d8afc1e0ec9f9cdebc265046f0c4af579471ddd"
         }
       }
@@ -5790,6 +5895,8 @@
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261214.1836",
       "lastChangedRevision": "20261214.1836",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -5812,6 +5919,38 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/cfgd-configsource-0.13.0.json",
+          "sourceDigest": "sha256:2ab56d6f19e75c15a5140361a1db157ab69a6823ad8db2a269ee28d6c9a2f388"
+        }
+      }
+    },
+    {
+      "id": "cfgd-configsource-0.13.1",
+      "contentDigest": "sha256:027171ba21708bf7cf8aa87b65aed2eb33ae9a8e1f59ea1fa051e674b5368aad",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:b6b0d4fe823cd5c5589bf686ccdd11f89b47cc5564d15dfe81a39f1267333966",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "cfgd multi-source configuration manifest (cfgd-source.yaml)",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "cfgd-source.yaml",
+          "cfgd-source.yml"
+        ],
+        "id": "cfgd-configsource-0.13.1",
+        "name": "cfgd ConfigSource",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/cfgd-configsource-0.13.1.json",
           "sourceDigest": "sha256:2ab56d6f19e75c15a5140361a1db157ab69a6823ad8db2a269ee28d6c9a2f388"
         }
       }
@@ -5888,6 +6027,8 @@
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261214.1836",
       "lastChangedRevision": "20261214.1836",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -5909,6 +6050,37 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/cfgd-module-0.13.0.json",
+          "sourceDigest": "sha256:ab7e095a9a3f65d812e4e83c3f9e1ba3fd47bf9aa46e675d7af51ee176e25676"
+        }
+      }
+    },
+    {
+      "id": "cfgd-module-0.13.1",
+      "contentDigest": "sha256:e81e1f500f3f517317273bcec8e375b9978fae924457f6103a982d90602ba26e",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:4bdf9047480bc96d6fb21d4a03fca65ba2173ad3a71b2c5bb10a834fe9a0c00d",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "cfgd Module definition document",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "fileMatch": [
+          "**/modules/*/module.yaml"
+        ],
+        "id": "cfgd-module-0.13.1",
+        "name": "cfgd Module",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/cfgd-module-0.13.1.json",
           "sourceDigest": "sha256:ab7e095a9a3f65d812e4e83c3f9e1ba3fd47bf9aa46e675d7af51ee176e25676"
         }
       }
@@ -5989,6 +6161,8 @@
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261214.1836",
       "lastChangedRevision": "20261214.1836",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -6012,6 +6186,39 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/cfgd-profile-0.13.0.json",
+          "sourceDigest": "sha256:436501675670352f65029ec2097abd2eb25c2221d589cdc951b73dff0218cf80"
+        }
+      }
+    },
+    {
+      "id": "cfgd-profile-0.13.1",
+      "contentDigest": "sha256:62f4ef6052f61c872fe398ae815487ac5c09a09bb392f11a63ca1addd27b91e1",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:e6123a18d8a28b576cb67ff2cb98062811d010f9bde269484e2838346e13e2b3",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "cfgd Profile definition document",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "**/profiles/*/profile.yaml",
+          "**/profiles/*.yaml",
+          "**/profiles/*.yml"
+        ],
+        "id": "cfgd-profile-0.13.1",
+        "name": "cfgd Profile",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/cfgd-profile-0.13.1.json",
           "sourceDigest": "sha256:436501675670352f65029ec2097abd2eb25c2221d589cdc951b73dff0218cf80"
         }
       }
@@ -6402,10 +6609,10 @@
     },
     {
       "id": "chrome-manifest",
-      "contentDigest": "sha256:5bf58e487cd29ea2e0b45f4739de3e312e0f7f88c38eaf5f8c2412f5ae2fafb6",
+      "contentDigest": "sha256:a6c2c3e6467ff062248b32304fd5e4b6f444c9611590df691867591d04306f1d",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -6413,7 +6620,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:47095f01aa3c92ae632d5f4cf431d8a0f112efc1be2c89ce25b558154eb66edf",
+          "digest": "sha256:785e58b98917b9b1842fd53c26559673c01cf804a2a10b4ee52301219f2361c2",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -6424,7 +6631,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/chrome-manifest.json",
-          "sourceDigest": "sha256:8fc2fe8078ed7c05dce7b6e3e969e160ca3ba20e22e410ab42dc801fcae8492a"
+          "sourceDigest": "sha256:5451e432918517f578023f5f78389d38dd18ee71aaeaf9f4436598fbe19b9911"
         }
       }
     },
@@ -6668,15 +6875,15 @@
     },
     {
       "id": "clab",
-      "contentDigest": "sha256:4a22e23bfbb308c0e1a6746b6551ddf335d6de025ab0028ae580a74ed84267f1",
+      "contentDigest": "sha256:02a1c9dd62aa16a7a19eeda34eff01e5b06ee86d122e34e5d0ad572fc2c727e5",
       "noticeDigest": "sha256:34490bdbcff33f509db99e795bfe85aff162858f4263b702e6343fca615e4aa5",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261130.1301",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/srl-labs/containerlab/main/schemas/clab.schema.json",
-            "source": "github:srl-labs/containerlab@b58232c09cc1ff65f206fe1a1dab770592503540",
+            "source": "github:srl-labs/containerlab@358c934c0a672c518cd7903d6227c7b6f617888c",
             "license": "BSD-3-Clause",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:cfa4516b59e739451d86b192c5e4aa15c42108e889e0eeceaa01e4aa956acbb7",
@@ -6686,7 +6893,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:7db47313544dd975c301450a3ca12d92b757b2bd8eb36145d653c226ebdfb37f",
+          "digest": "sha256:9fae60ce1f1df1ed9973a45c386c06e2a4e13b9d97c1f2ed6a2141d6a585f4dd",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -6703,7 +6910,7 @@
         "provenance": {
           "license": "BSD-3-Clause",
           "source": "https://raw.githubusercontent.com/srl-labs/containerlab/main/schemas/clab.schema.json",
-          "sourceDigest": "sha256:edbc64f5d0ad10b4941ac1e9d940bd835f3c200cce40aa600614e3693e72ea59"
+          "sourceDigest": "sha256:0e2b934b18ae83c1ed4d4957f2acf2950400ec18d2389ed77e20e3657978b86f"
         }
       }
     },
@@ -6713,6 +6920,8 @@
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
       "lastChangedRevision": "20261207.1245",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -6735,6 +6944,37 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/clang-format-21.x.json",
           "sourceDigest": "sha256:22b92def89ba2980223ed51f97cb0661fbc6fb66d90981862a4f1f8c479837bc"
+        }
+      }
+    },
+    {
+      "id": "clang-format-23.x",
+      "contentDigest": "sha256:2ca2292d0205d4aeae91101e62f96c2a0bfb086c26be1125ee05ad47e4bcb971",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:0cb88702121d74dbbc2b647268aaa51d25033571160f114a281793e56101f0bc",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 917
+        },
+        "description": "yaml clang-format config",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          ".clang-format"
+        ],
+        "id": "clang-format-23.x",
+        "name": "clang-format (.clang-format)",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/clang-format-23.x.json",
+          "sourceDigest": "sha256:1f62887401bb6bba9969d040b8d30841c96b00a62665818b91d54b3212e40a23"
         }
       }
     },
@@ -6773,10 +7013,10 @@
     },
     {
       "id": "clangd",
-      "contentDigest": "sha256:719a88f7b654f84225e43a0f660cb0cd1d974acb0ec11457adf09a8487c8430d",
+      "contentDigest": "sha256:685ad7ba3b53b8368564272954aa4035912d40cd57d7bea80b0f8e08e0413245",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -6784,7 +7024,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:76450ac4fa2d32adbe5ef70c746ecb74a67d85aff09156c22896b4f0399798e4",
+          "digest": "sha256:c14b7af937d72550a5b31153d518684c9ad79e3007d14c25750acdc22876a80b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -6807,7 +7047,7 @@
           ],
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/clangd.json",
-          "sourceDigest": "sha256:52cd13cf824ee7a6e80da31dc0715eea83f84a3fe367f9f5142c45e7ea764c30"
+          "sourceDigest": "sha256:9d8db8ffe4d84d33ce8d9934c831f62bc2ecbaa5aca01b8c6ffeae67cbeda6ad"
         }
       }
     },
@@ -7093,10 +7333,10 @@
     },
     {
       "id": "cloudbuild",
-      "contentDigest": "sha256:a28014d02f01a2e1d1345dfcb44677a975712f72b1a7fdd015ae4126debcb0ed",
+      "contentDigest": "sha256:6079316da7d47b658d6f0ef47873a6478e4561a2e1353814dd8e628c50467fab",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261123.1151",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -7104,7 +7344,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:47b7892c16098de668098ca543f40b4bd81085d43ad4bbf4c175660a40c02f3f",
+          "digest": "sha256:b26c7bf504adf1ef0181f66beeb3495af0aac09bc6bdc58cb4ee4a8f3aa8c113",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -7123,7 +7363,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/cloudbuild.json",
-          "sourceDigest": "sha256:9c7a5acad40fa4c95e078e0cfd699ece7fe737330a6ef763657716d978caa1c3"
+          "sourceDigest": "sha256:5287ce8952bed122807b54ccc655d9be02f703cafde7a39d353441dbf182e5dc"
         }
       }
     },
@@ -7419,10 +7659,10 @@
     },
     {
       "id": "codecov",
-      "contentDigest": "sha256:596435bcb9f8a7dc95f17065c597720e049a7a98f270e66d28eaf310cdd30bae",
+      "contentDigest": "sha256:2e3f41c5045cc57eef7537e48e496dce69819e7ac169390e860b9908215628eb",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -7430,9 +7670,9 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:fdc2842f0db0270d7d8f2c66b698edd658ed6d88395ced6ef6350f40f72c4955",
+          "digest": "sha256:73d762048062bc144db6199fecc3e669ee1d270475f738d90b6ac65580f3b499",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
-          "size": 915
+          "size": 916
         },
         "description": "codecov.yml files",
         "dialect": "http://json-schema.org/draft-07/schema#",
@@ -7449,7 +7689,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/codecov.json",
-          "sourceDigest": "sha256:50889874380570994b20acec390bb53dba26c70ae1c33b408d837fbc4cee7744"
+          "sourceDigest": "sha256:e9840410527adbf38d64d9cea0f7de61518c4895bdfb559011ad5a740b5d00f7"
         }
       }
     },
@@ -8176,15 +8416,15 @@
     },
     {
       "id": "config-4",
-      "contentDigest": "sha256:dfabb213b7d5f513279e109ddeac0c57ed9637e80fdd014daaf4decbcbdcfb89",
+      "contentDigest": "sha256:8eb98e2decaa06732814f8cc393abfa29e5a4e6418a8670adb895372cd6b5a05",
       "noticeDigest": "sha256:862252154be36705cbad29334e02596abd3592bcdab2b8e92f3d67b2864f80a1",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/master/schema/config.json",
-            "source": "github:jesseduffield/lazygit@1b9b9c4289f1dc62db863c7ebb3914a5e5cc4bc6",
+            "source": "github:jesseduffield/lazygit@83fcbc5b0beba0f04a6525faa8f06b3d93f67ea2",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:52d2fee59711a3373bea27d637831b5ab234443d3cf1d68ec076a37d0ed3c333",
@@ -8194,7 +8434,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:009e89e0b947eb209d4d25513c31e0f4b5413d2fcb1b1099e6dc714818a4e7b2",
+          "digest": "sha256:8e4c6181e7d9d18221d96f4f7057375eeef8d01c74ea98067cd18d29c60a526b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -8210,7 +8450,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/jesseduffield/lazygit/master/schema/config.json",
-          "sourceDigest": "sha256:96a8ea591f13ae13e048fa268e647780e4b3777abca3fbeb5027ab0b98df3270"
+          "sourceDigest": "sha256:7efa5215ed8f3326a052d38560cefda53c89643ed5dd7fe254eda39383360cfb"
         }
       }
     },
@@ -8668,15 +8908,15 @@
     },
     {
       "id": "config-schema-4",
-      "contentDigest": "sha256:9ea5bb2b1ae97af1382c7de48027416bce4311659c41d1070e4f13134b68ce62",
+      "contentDigest": "sha256:4e4c815ac5271e87270c4fbfb25ede4af8db8f8da84c062bad4fd7fe8971ba6f",
       "noticeDigest": "sha256:db920bbe63fcefbea589f7e743470823800ca385b26d8d35b8e32af96f7d8626",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/kometa-team/kometa/nightly/json-schema/config-schema.json",
-            "source": "github:kometa-team/kometa@5c01cbd38bdf43fd2852c4d32e242e8d5ec25db4",
+            "source": "github:kometa-team/kometa@b85a9c62fd258547261d6ab0006faa34facaa5be",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:ec4e791bbefa93c524a162a29c1ccb7cefb182225c0372aa913182874afaccb5",
@@ -8686,7 +8926,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:07919bd8d49865466026c9fe914ef9e1d8357fb373c3d69e5888ee7146ba9cf3",
+          "digest": "sha256:7e68fa7a0435c4d87541992ec35d7478056440e5c86020cfa35acee2b5fa0d76",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -8697,21 +8937,21 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/kometa-team/kometa/nightly/json-schema/config-schema.json",
-          "sourceDigest": "sha256:fda53769267573b87ff9867e2bf464689deccf09453315513650cb1ae8646527"
+          "sourceDigest": "sha256:d3646bd0bce2e58da4a8e043d2c8e91381b7a825b28dc0156cdaf4c543659466"
         }
       }
     },
     {
       "id": "config-schema-5",
-      "contentDigest": "sha256:f639e9429765ca0d4168d441b1104791b9967ed128ed0ed68b89720b92626809",
+      "contentDigest": "sha256:dd748329d826271933565ab8cb8aef4af577038a862b606c389c1f5c9247ba6c",
       "noticeDigest": "sha256:d70e2d0e68b84df9ba5e988dd6025d35a654fe5d15932f2c26e7b40ee234ba3f",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/shopware/platform/trunk/config-schema.json",
-            "source": "github:shopware/platform@c0c0bb1d7b76aa98f747198c462c4c9e424fa6f9",
+            "source": "github:shopware/platform@b25f9e1cd275e71261ba40d12c46dc90197fbcec",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:8f1a984e0b8e22a4f4e0bab9f50e56ee24f02a817b49bcd8dfba014d7e9d0c6f",
@@ -8721,7 +8961,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:0987567ee7abc7f825b54756768a8b34e2cdb839fe4377627c282a46a5cad4e9",
+          "digest": "sha256:d255ac82eaecdc832a0b966f7331444c626a0cab79503adfa53c69c313fba76e",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -8736,7 +8976,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/shopware/platform/trunk/config-schema.json",
-          "sourceDigest": "sha256:d0066d35844e4df2ef1e56e72ab36f37ee2babc7ea9d32c2768d078102d588f2"
+          "sourceDigest": "sha256:8ff661d9f0526a6ae578c4ea1028efbbcdf323e479f8d0a9abfab12b6739e007"
         }
       }
     },
@@ -8848,6 +9088,46 @@
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/aws-quickstart/taskcat/master/taskcat/cfg/config_schema.json",
           "sourceDigest": "sha256:bad542398cccfc5d31c3821254e0c073520c06789156b03a4e829849b494a2d0"
+        }
+      }
+    },
+    {
+      "id": "config_schema-2",
+      "contentDigest": "sha256:ff08f26349314d8d257bc9fdd1e2e4312031167310f6a1a2f79ee4658dc56280",
+      "noticeDigest": "sha256:dca9dddbf5e596c64a799212d4bc371e3e1932e0e49a1205520c6f4662acdabc",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/aws-greengrass/aws-greengrass-gdk-cli/main/gdk/static/config_schema.json",
+            "source": "github:aws-greengrass/aws-greengrass-gdk-cli@24bb5fe83ec71c8e8cd701f2b5bc9fd5910814d0",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+            "noticeFile": "NOTICE",
+            "noticeDigest": "sha256:d4290ed64c2edd0fce1d84e3f9dfb2881240fe534def76b8cd29ed6af683e287",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:6ba88d0c711faf77a8efaa7505fc1101599b3a08e2929e16fe79831259dc2aef",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Configuration file for the AWS IoT Greengrass Development Kit (GDK) CLI",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "gdk-config.json"
+        ],
+        "id": "config_schema-2",
+        "name": "AWS IoT Greengrass GDK CLI configuration",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/aws-greengrass/aws-greengrass-gdk-cli/main/gdk/static/config_schema.json",
+          "sourceDigest": "sha256:ed3cf5fcdeaeeebc63606a694215effded889df25f00c0ededfad9af2b9fa66c"
         }
       }
     },
@@ -9011,15 +9291,15 @@
     },
     {
       "id": "configuration_schema",
-      "contentDigest": "sha256:e1aedb67a502bffc23bff45e6dd6dfbdb8111df0b2e27e95dbfe2e3bf8a01045",
+      "contentDigest": "sha256:85b67bbc95ca3ec77d74b2c977dbcb7e690fde82fbfb34c1e1acfbb54fddd5d6",
       "noticeDigest": "sha256:402d2314357b73fda5447c4faab8e9c5a7a49c3c111c5c9b6655e9eeffe39de0",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/oxc-project/oxc/refs/heads/main/npm/oxfmt/configuration_schema.json",
-            "source": "github:oxc-project/oxc@229173f225bfe205c73e55ce31cad21f9c8fe3ba",
+            "source": "github:oxc-project/oxc@506c2dff1f53de1d43131e1e82a0789f9558c9ae",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3",
@@ -9029,7 +9309,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:d573a5fa10e547bca935b474d8fe526bf8d74913f7335d56fd8dbbf5007c7be5",
+          "digest": "sha256:b0cb9f6a848659ac84ac6851fbce8cc2e373d4e0268e18a59149389498f426f0",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -9044,21 +9324,21 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/oxc-project/oxc/refs/heads/main/npm/oxfmt/configuration_schema.json",
-          "sourceDigest": "sha256:13f7d371d0b47d6310919e8c3596fd47a7fe19fb6faf8de8206f4046666d1c82"
+          "sourceDigest": "sha256:f3165248a26f2bda319b52cddc71dfc885a5cfe35b47de6b4f8914d6d23fe6b0"
         }
       }
     },
     {
       "id": "configuration_schema-raw-githubusercontent-com",
-      "contentDigest": "sha256:7fdd39ef5237399b76321623c36f43b781e5821896a6235611bfa353ca4cd870",
+      "contentDigest": "sha256:6b1283155c4a263f559971ebac4fab697f5ec8c8a00e444c52f0abc605cc4aaf",
       "noticeDigest": "sha256:402d2314357b73fda5447c4faab8e9c5a7a49c3c111c5c9b6655e9eeffe39de0",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261207.1245",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/oxc-project/oxc/refs/heads/main/npm/oxlint/configuration_schema.json",
-            "source": "github:oxc-project/oxc@519e9a0d0790262862fa0c258050f8a7f1934877",
+            "source": "github:oxc-project/oxc@506c2dff1f53de1d43131e1e82a0789f9558c9ae",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3",
@@ -9068,7 +9348,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:cec31e0931fb1ba8d8ae65935a347df70ee74952d2453bc8425aa8fe2b69b73a",
+          "digest": "sha256:a1cab9ee23f5945b364b653c6cb495322b5bd8e47791b7fbe045ccdbdc40fea9",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -9083,7 +9363,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/oxc-project/oxc/refs/heads/main/npm/oxlint/configuration_schema.json",
-          "sourceDigest": "sha256:bbbb991b355517088b2c4c3d72dc958aea612b1a3de5e5df73a84610dc1ecce6"
+          "sourceDigest": "sha256:5eb41286d72751689ccd34545e79d5e5dbb2def79ab814f03a51448fd0175b79"
         }
       }
     },
@@ -9164,10 +9444,10 @@
     },
     {
       "id": "container-structure-test",
-      "contentDigest": "sha256:fd2666112b6858f9a50dc24eedd27204514c788de824e812f69d30098567718a",
+      "contentDigest": "sha256:75bfdeb6f8076f03d4ed058280d1cfa462c106aed6dfee3ea3af8c5336e69636",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -9175,7 +9455,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:88851695f301f65ad49c23007265008de3ba12cd8b11dee89541ba82ac1774bd",
+          "digest": "sha256:e635ecb9f183ae582cae6eb4b00fe423183763e209565dfad81db0b45758a536",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -9190,7 +9470,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/container-structure-test.json",
-          "sourceDigest": "sha256:b531ff5e7d04fb740a078ea6de50424bb5526d1044b9b4af9bfe0468a7c215cf"
+          "sourceDigest": "sha256:1201110a19759e2d2888ccd874bc4c7b1ba7180eac4ffc04bc2a93f16a92058c"
         }
       }
     },
@@ -9372,6 +9652,8 @@
       "noticeDigest": "sha256:b3850d376faa26eb143507824177544e2d9412f5fb4c387ca8ec28aadbd41e84",
       "firstRevision": "20260929.1809",
       "lastChangedRevision": "20261221.1009",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "detections": [
           {
@@ -9403,6 +9685,85 @@
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/main/crf/schema/crf-schema.json",
           "sourceDigest": "sha256:0778853f325b681c13b28ced2273f2d0ef8fc7ea1cb9058e9ae460e0a6e93ef9"
+        }
+      }
+    },
+    {
+      "id": "crf-schema-raw-githubusercontent-com",
+      "contentDigest": "sha256:446ee3ccd24ffe795f4691301acbef2d65e155ef3ed8d0ab9bbaf34e86a5c193",
+      "noticeDigest": "sha256:a467d6387e710e9c9907603308fd957c5fdd25df8241a33e6215bdd5d00d59a3",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/crf/schema/crf-schema.json",
+            "source": "github:reasoning-formats/reasoning-formats@54ef4221bcbf3de2a71f75954e1b4f3cec2f71a5",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:15c683fd20b23d3715193542fa15ee3451798aa8541cced59dbbf48df11edea6",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:d80b472a03412f65a5d1150be8ba6561e1447f6bb496abbec5be3f195d9f8d2d",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "Organizational context as a graph of entities - organizations, systems, policies, facts, capabilities - that decision records reference and are validated against",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "*.crf.yaml",
+          "*.crf.yml",
+          "*.crf.json"
+        ],
+        "id": "crf-schema-raw-githubusercontent-com",
+        "name": "Context Reasoning Format (CRF)",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/crf/schema/crf-schema.json",
+          "sourceDigest": "sha256:0778853f325b681c13b28ced2273f2d0ef8fc7ea1cb9058e9ae460e0a6e93ef9"
+        }
+      }
+    },
+    {
+      "id": "crontab-lint",
+      "contentDigest": "sha256:0ebd5ab181f0ad1b381cc018f64dd43d78ad672801d7785f63717feb8149ed92",
+      "noticeDigest": "sha256:c990a55e63c3012169c7808a9362b15e452d73e410b114125533291ca791c4f9",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/ThomasFaivre/crontab-lint/main/config/crontab-lint.schema.json",
+            "source": "github:thomasfaivre/crontab-lint@e25d9cdb42424ccc47df79383ca5a2d80a780ef0",
+            "license": "MIT",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:f13d359620267a07b423cec4ad8d329c590d8711e578c35a47420d0ad5987fa3",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:869f46203fcb6a71172d49160b17abe0fb4cc92f46515c336ace376a9df828d5",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 886
+        },
+        "description": "crontab-lint configuration file",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "crontab-lint.toml",
+          ".crontab-lint.toml"
+        ],
+        "id": "crontab-lint",
+        "name": "crontab-lint",
+        "provenance": {
+          "license": "MIT",
+          "source": "https://raw.githubusercontent.com/ThomasFaivre/crontab-lint/main/config/crontab-lint.schema.json",
+          "sourceDigest": "sha256:4b7a3a945365c5f2d9483aef64f6956f660426a5953fcbc0e968a1020a0b9726"
         }
       }
     },
@@ -9502,15 +9863,15 @@
     },
     {
       "id": "cspell",
-      "contentDigest": "sha256:ede270a6a4de981f96f481c454f3614f3989ff18dd637db01f9fd10cce86f284",
+      "contentDigest": "sha256:f0a3c278e1e22df919453e7246acc254ad7149dd362376306d909e00ca1cb36a",
       "noticeDigest": "sha256:c904fd3640320016ad79a796f787621c72ce1a9d1a3d02b58e32b50da02ed21c",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/packages/cspell-types/cspell.schema.json",
-            "source": "github:streetsidesoftware/cspell@5a99867af3e6cabbab2c195c4fb395c8a9b4900a",
+            "source": "github:streetsidesoftware/cspell@a0d55e27ab7e29b17a469d568df7ebfcb8d658a7",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:8f25081b9c88019c4b9830b399238c2e39a424aab716f9d8b0053104e907e9e9",
@@ -9520,7 +9881,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:648a4b373b1d0b3a170d9029e2209501ccb9338e386e5ca779994852deb4b78a",
+          "digest": "sha256:2b3d31c039cebd58efd314e74f8dd139b5a4f9c490416dfea8b10a91ccc4bc62",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -9542,7 +9903,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/packages/cspell-types/cspell.schema.json",
-          "sourceDigest": "sha256:0e41f164dbb8b9834c44dc2436dbd55d16a8c40a4d7fa3eab7af19db7d3097ec"
+          "sourceDigest": "sha256:e0e1c9d2b65d2511959d8b862c8928ee426dbf993d16b44f0c5e136c7c3858bd"
         }
       }
     },
@@ -9884,10 +10245,10 @@
     },
     {
       "id": "dart-build",
-      "contentDigest": "sha256:ab6488370e277a3836826d95a2726ac524fc90387c5bec26473477b05858467d",
+      "contentDigest": "sha256:ef644248d916897f5779ae68afba94d737edc47aa4b5c16d5e9fc93e50da0629",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -9895,7 +10256,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:102777d18e637584106ba77d16ddc8cdfc81f220e43f45f62f7b524c5048e0d0",
+          "digest": "sha256:a5529b18fda2f5922ceff63694447a22c3b07a0b3a85a5a786d1a4d639ff7b84",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -9906,7 +10267,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/dart-build.json",
-          "sourceDigest": "sha256:2dfe622a59d55e2d55233a0cf32f76a03e6aeb45e370c538f4da20b7fd30f0e1"
+          "sourceDigest": "sha256:1016f778a06d074e785a4144c45db5ee67a8f0aa84e9dd30e9b08852c8bdad87"
         }
       }
     },
@@ -10631,10 +10992,10 @@
     },
     {
       "id": "dependabot-2.0",
-      "contentDigest": "sha256:a3f32f226012e4f359e71cd2288a3198d2dadfeabb0c4dd400c710ea47a6ece7",
+      "contentDigest": "sha256:6fa4e06594ae0eb1fce63bea17496b2c17b8dd533c01c706e6573c6b51c4747d",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261123.1151",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -10642,7 +11003,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:87323bea4b4aff6f6ab22c479d58b174a957669457883807b83b1e7a81dd77f3",
+          "digest": "sha256:6f40f4abc5467316a316e2e3f3642b118423b18346a0349b4cd1ae537b9b9107",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -10659,7 +11020,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/dependabot-2.0.json",
-          "sourceDigest": "sha256:891027089ecaeaf235ba78fa6ec255542a49465e6cb71ffb92606a2d9edbc1ea"
+          "sourceDigest": "sha256:9cd4cb330a84c55f9793ef68afc11d360ee27ca305aefbfe4c587db8c150cbc3"
         }
       }
     },
@@ -11143,10 +11504,10 @@
     },
     {
       "id": "docfx",
-      "contentDigest": "sha256:6618c5d25f4a1c7fd83290ec7feb6bbadcb9c28111db657bff3b3cba88be4ff4",
+      "contentDigest": "sha256:a238b475ca27fe3c5d8481aadbee537f80f58f84aad283311bba277a9407fb42",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -11154,7 +11515,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4e61f7dba9025feb5c60c42c6e81cee41f88f906050ad6e293f3fd40279ca704",
+          "digest": "sha256:356c71d8bc31174bf71a76960a21976f2c00a7ac2c70a9d6b09c04378e20e28f",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -11168,7 +11529,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/docfx.json",
-          "sourceDigest": "sha256:f12ebfe7f8cb089054109ee4747170f48a64796c97e71091270b4f851d99d9a7"
+          "sourceDigest": "sha256:a06e1506c2bae391400fe4273faabb3a6dffb8ad077893e0cd953757e55b9ec7"
         }
       }
     },
@@ -11437,6 +11798,8 @@
       "noticeDigest": "sha256:b3850d376faa26eb143507824177544e2d9412f5fb4c387ca8ec28aadbd41e84",
       "firstRevision": "20260929.1809",
       "lastChangedRevision": "20261221.1009",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "detections": [
           {
@@ -11467,6 +11830,46 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/main/drf/schema/drf-schema.json",
+          "sourceDigest": "sha256:9a18eea44d35a6c96c0d2de17ed65103ff1cee364524af06b30c98f49ae6fef2"
+        }
+      }
+    },
+    {
+      "id": "drf-schema-raw-githubusercontent-com",
+      "contentDigest": "sha256:7225d37018b1675703b736b6e0c8c90ed17fdb48bf59942d5cda584dcecb18c5",
+      "noticeDigest": "sha256:a467d6387e710e9c9907603308fd957c5fdd25df8241a33e6215bdd5d00d59a3",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/drf/schema/drf-schema.json",
+            "source": "github:reasoning-formats/reasoning-formats@54ef4221bcbf3de2a71f75954e1b4f3cec2f71a5",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:15c683fd20b23d3715193542fa15ee3451798aa8541cced59dbbf48df11edea6",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:f9b4f94f974d21530a51b462fe06a6c1bd0612b127d64333d6c38d2f5570fafc",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "Decision record capturing the reasoning behind a decision - constraints, objectives, assumptions, tensions and synthesis - as structured, validatable fields",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "*.drf.yaml",
+          "*.drf.yml",
+          "*.drf.json"
+        ],
+        "id": "drf-schema-raw-githubusercontent-com",
+        "name": "Decision Reasoning Format (DRF)",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/drf/schema/drf-schema.json",
           "sourceDigest": "sha256:9a18eea44d35a6c96c0d2de17ed65103ff1cee364524af06b30c98f49ae6fef2"
         }
       }
@@ -12228,6 +12631,8 @@
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
       "lastChangedRevision": "20260929.1809",
+      "heldSinceRevision": "20261228.1055",
+      "heldReason": "removed-upstream",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -14321,6 +14726,40 @@
       }
     },
     {
+      "id": "flashjson",
+      "contentDigest": "sha256:544a6350c6f1f59873c4296d25e0d67a46b15b77bde2f194f7111f4e28dd40bc",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:3882643c1bd71e888213154b8f50e5fc960ceae8efd73229170f2c77789e7985",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "FlashJson documents and configs (JSON superset: typed values, directives, .jsonbin). Spec: https://flashjson.mintlify.site",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "flashjson.json",
+          ".flashjsonrc.json",
+          "flashjson.schema.json",
+          "*.flashjson.json"
+        ],
+        "id": "flashjson",
+        "name": "FlashJson",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/flashjson.json",
+          "sourceDigest": "sha256:488dbb17ddf0bbef5291f67d3130ca149a7b8fc0d39b7e5cef1695e103d0d416"
+        }
+      }
+    },
+    {
       "id": "flatpak-manifest",
       "contentDigest": "sha256:0bca3dd88830f934dc95bbdb17d8d00a5f6e856948d3cd29ed4c730bccd83765",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
@@ -14355,15 +14794,15 @@
     },
     {
       "id": "fleet.yaml",
-      "contentDigest": "sha256:98e344c2a197c5c2ff47c907aaa76ced435ffeeebae24a19fd9c452941fc62bb",
+      "contentDigest": "sha256:887c2ddaded70a9de05f492783a46a7d7db36698115bbe37e8283a83f976d63d",
       "noticeDigest": "sha256:9b9a0abf13475bea3f5afda2bf2c4e9078c5ec93745ef045051c82a3ebd3b36f",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261123.1151",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/rancher/fleet/main/schemas/fleet.yaml.json",
-            "source": "github:rancher/fleet@cf57d83cff28d9096c3793be8f9d538717ff320d",
+            "source": "github:rancher/fleet@634cf9a48d3d6b71b34bd15fa0937a0961667291",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
@@ -14373,7 +14812,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4c126d0de5813d9c0d0b2057d0c8ed9eb0fd24c0d5752adfd85d14cd352674b8",
+          "digest": "sha256:569dfe010fe65fa16f3c07a771e376463d2f7e283b83b8ee5171165f4e100b67",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -14387,16 +14826,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/rancher/fleet/main/schemas/fleet.yaml.json",
-          "sourceDigest": "sha256:1611920aaa569b17faadd135033a154bd8aedb94bb8d34049bf765660ad86ede"
+          "sourceDigest": "sha256:4f124b8682b7633c313c8c62a5213c888268727f1dc6813efc78ee2c2c11de3c"
         }
       }
     },
     {
       "id": "fly",
-      "contentDigest": "sha256:bbcbf60db8ec2efdfffd48eac098452009933ec2301613449792e405e74ce9fd",
+      "contentDigest": "sha256:c28ad5a0c1d21ce3a1d5f046ebcb01f62eeb598f8836c823943bcfe48d74cc98",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -14404,7 +14843,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:7137af2313e6e782a80b2486046e709591f46aa0dbbdd5f56c426024e2617c05",
+          "digest": "sha256:da7a964be61fc82d9fb296502ea065c5b57967ea53f11ac90f1c2bb18605d2e1",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -14418,7 +14857,71 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/fly.json",
-          "sourceDigest": "sha256:eeb33ca37afc2db32fd108d9fa3b26625ca2798463fa64e533e41cc80a2997fb"
+          "sourceDigest": "sha256:a786ec7acdd6186b768b4b162537603de91038cfa31096c5cb9d782dd5a273c9"
+        }
+      }
+    },
+    {
+      "id": "forgejo-action",
+      "contentDigest": "sha256:76be827b946ca74080b0db0bc7ae85a9c47f1d50b5bfab8332256151fea7ca6b",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:4cc82de30c9730bcb5a65b3f3d2c5b887cf7386576ce8caa9f7ea8312938487f",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 914
+        },
+        "description": "YAML Forgejo Actions",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "forgejo-action.yml",
+          "forgejo-action.yaml"
+        ],
+        "id": "forgejo-action",
+        "name": "Forgejo Action",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/forgejo-action.json",
+          "sourceDigest": "sha256:104f9d815a7ee5bcc077ae59f569a2499b8884108d7895006449cf471fb7916b"
+        }
+      }
+    },
+    {
+      "id": "forgejo-workflow",
+      "contentDigest": "sha256:2c5bd83f13f9771c4cd486cb1c7a5b6e5e2a79e7b0101d2175f59fb266cdc802",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:a7efb712538afa719f9b5057674f65c31bd6ab19f073e1bcb3c8d58129ff4303",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 917
+        },
+        "description": "YAML Forgejo Workflow",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "**/.forgejo/workflows/*.yml",
+          "**/.forgejo/workflows/*.yaml"
+        ],
+        "id": "forgejo-workflow",
+        "name": "Forgejo Workflow",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/forgejo-workflow.json",
+          "sourceDigest": "sha256:7546acb089bd72c16e997ff9211a7c600892a0ce0981244c5d3b2738f05f657a"
         }
       }
     },
@@ -14620,6 +15123,76 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/foxx-manifest.json",
           "sourceDigest": "sha256:058922909bf8f0cf5bd4c69ea6464ab080a9a393b9d3611acb527ba170d0fe7b"
+        }
+      }
+    },
+    {
+      "id": "freight-ai-governance",
+      "contentDigest": "sha256:8a23c20befa1602d14a4e0fee66dfdf8aa2ab11eef405015f22799fb8e8ef209",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:fc92c9453fb92692163e4aecd2e117f52337581dcc12714135b6fefebeb192da",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 915
+        },
+        "description": "Strong Tower Consulting 12-Factor Freight AI Governance and TMS data-readiness profile (https://strongtoweronline.com/calculators/freight-ai-governance-scorecard)",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "freight-ai-governance.json",
+          "*.freight-ai-governance.json"
+        ],
+        "id": "freight-ai-governance",
+        "name": "Freight AI Governance Assessment",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/freight-ai-governance.json",
+          "sourceDigest": "sha256:e01528fd2ad629437c14d814e2651a0200a3b39986e01657e08543036b9b5d54"
+        }
+      }
+    },
+    {
+      "id": "frogbot-schema",
+      "contentDigest": "sha256:2af34efc8587261d7bdfd854df2cf6193c5660e09bee79dfd9434bd1b352e817",
+      "noticeDigest": "sha256:f5b2fdea0f06f31ac80a4ea270a8c1c3fb385b6481eb69be1a222943ba3e95a6",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/jfrog/frogbot/v2_main/schema/frogbot-schema.json",
+            "source": "github:jfrog/frogbot@5851446db35a5a1e217d60f5a94d668a10283964",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:ba52b3c3bfd17f260ba9402e00663bf0fea2e8528c4a3eb16ace5690a1b4936a",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 915
+        },
+        "description": "Frogbot v2 configuration for scanning Git repositories",
+        "dialect": "https://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "frogbot-config.yml"
+        ],
+        "id": "frogbot-schema",
+        "name": "Frogbot Config",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/jfrog/frogbot/v2_main/schema/frogbot-schema.json",
+          "sourceDigest": "sha256:dae32a60b5edcc92bea5d0666d2fe37b54531b82eb7417318f941d6396d21b9f"
         }
       }
     },
@@ -15796,7 +16369,8 @@
       "contentDigest": "sha256:33b1af040eac7d1be7f346604143ed65149f1bbf7c7c7e0ba0bf0790e9118ad3",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261123.1151",
+      "artifactRevision": "20261123.1151",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -15814,9 +16388,7 @@
           "**/.github/workflows/*.yml",
           "**/.github/workflows/*.yaml",
           "**/.gitea/workflows/*.yml",
-          "**/.gitea/workflows/*.yaml",
-          "**/.forgejo/workflows/*.yml",
-          "**/.forgejo/workflows/*.yaml"
+          "**/.gitea/workflows/*.yaml"
         ],
         "id": "github-workflow",
         "name": "GitHub Workflow",
@@ -15955,6 +16527,37 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/glazewm.json",
           "sourceDigest": "sha256:4ef4ce75295cf57a236f36b2ab3b98379f6942c944a97b5b47477fb5a4f7269f"
+        }
+      }
+    },
+    {
+      "id": "gleam",
+      "contentDigest": "sha256:6e60105ddee54d1177c9fe11acbc610799ec16195f5312ee08db9ed02d469985",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:c914ca1b6194280b806dffd92fc6035590dcce74cf6fe7cf31b8f39eba2d14b2",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "Configuration of a Gleam package",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "gleam.toml"
+        ],
+        "id": "gleam",
+        "name": "Gleam",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/gleam.json",
+          "sourceDigest": "sha256:93fb24e71ec115c6928edc3523435b384930002eb6e13f3dcdb3e7cb0c667d47"
         }
       }
     },
@@ -17033,15 +17636,15 @@
     },
     {
       "id": "hassette",
-      "contentDigest": "sha256:460c0ba0555cf1e467cd949b3b25dd1c10e6b108d2af8422f0fa89fcc7e7abcc",
+      "contentDigest": "sha256:ce0515e2b73c3f2aaf36b589d83ebed6d600fa264423b10c4c3a428fc8a16d94",
       "noticeDigest": "sha256:2b7172789a7e5603bc99c14d4b536e637c09b10217a4d98570096b1809a50c01",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/NodeJSmith/hassette/main/hassette.schema.json",
-            "source": "github:nodejsmith/hassette@0c22908079f4b6a89dd6a910f9f9a41c8ebb7b7e",
+            "source": "github:nodejsmith/hassette@7f63f5806bb0c399e8156dd03e1e9316be4094be",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:1552e7db2180c54a37bad4201531149d6daed98f8a21b8b1e24929ad6355cd06",
@@ -17051,7 +17654,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:9987baf51d2ff3e6f5bdeabfabeed7833e8b16628cdaad96ba9eabebf143c21a",
+          "digest": "sha256:32512d7df8e948d7c297212eb635951b7cf9b2fec86727369756d8f5d147a3bb",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -17065,16 +17668,16 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/NodeJSmith/hassette/main/hassette.schema.json",
-          "sourceDigest": "sha256:2f81c616b32930d17396644e2ee2cac6bad87a3477d5038d5392dd38af329e3f"
+          "sourceDigest": "sha256:d3331a9ead5a2f8d33238fb1cb0165f271cc71205d1d75b26e9b9633a5b4d66f"
         }
       }
     },
     {
       "id": "hatch",
-      "contentDigest": "sha256:d4a1465246f17d212b1b7e768b9f66eeb710f634ce2911ca0e36e99f94c4bbdb",
+      "contentDigest": "sha256:a7d789e865d050dea8280d672dc2a4c0c6bab0b85cdbccba062733bd33e07252",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -17082,7 +17685,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:fe4a81a83b8f3d11110b4a1aa3c239a21d8aadc92f4337c263838fe6f6ccde36",
+          "digest": "sha256:cf0846594a27267fd275811b85adc9e57598fdfe7472dd4484bc1d29b9d3753b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -17096,7 +17699,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/hatch.json",
-          "sourceDigest": "sha256:2ca322a06ea937b40534320c8c48510483402b2878912826bd2aaa3a76ab4c3b"
+          "sourceDigest": "sha256:7c256b2388ce468bfa2468d0e5fcf1f6da373cf78080e8568526a80e23dadda4"
         }
       }
     },
@@ -17140,10 +17743,10 @@
     },
     {
       "id": "helmfile",
-      "contentDigest": "sha256:2f33b532c080ba2e82bfa4f3904195bd4f7949c7fb9e593268bd9202208312a1",
+      "contentDigest": "sha256:45f0fd48cb8012f044bf8ad0bbccf251b22d23e2215f804fbc7ebb7ca2e4c6ff",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -17151,7 +17754,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:3747c9ea4d319c0fde9396e176ddf50dc380cb15f1c5c55842082c97da860370",
+          "digest": "sha256:f401ff58f286a391aeb96fc96b91d1a44abc15fab312716ac64b09608c7743ef",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -17166,7 +17769,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/helmfile.json",
-          "sourceDigest": "sha256:1454decbbe08094274844c1e683146ce5630d5f0f5d5fb5c0ac833b335d129dd"
+          "sourceDigest": "sha256:9909943710697e51268463bb6b24fa0de29d1e3c3e0b2615f54b8473c84e11c2"
         }
       }
     },
@@ -17267,10 +17870,10 @@
     },
     {
       "id": "host",
-      "contentDigest": "sha256:a7ab98f8d233a4b847142729260eb9901d94e25a2986ceb7ca4ea61f3b18f3a0",
+      "contentDigest": "sha256:738bdd8878a8771079caa9486f477df08a3bd1ea74ace8e4d7ef13d8a5a0b07f",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261116.1043",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -17278,7 +17881,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:af6dc89c0cf3a7041f3fe2cc17566ea8656212c50089c1bcccb8e61eeb3f28a3",
+          "digest": "sha256:3030efbb3a8ccc163f4e3bfe334ad269ba68dd40bf5143197d1b25160055e305",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -17292,7 +17895,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/host.json",
-          "sourceDigest": "sha256:023f06155f9c65aef687fd73508a8e2ef926723995c5df0d4c3ad932c0dc0066"
+          "sourceDigest": "sha256:fd9042d5f357f0f9c2a84d3606d2a0324df8afaa042281c9eb7252f5e476eb46"
         }
       }
     },
@@ -17329,10 +17932,10 @@
     },
     {
       "id": "htmlhint",
-      "contentDigest": "sha256:5812ae583f1aca7867b213e78744c7cc1f87de5ba348db8fbd43026a72318c26",
+      "contentDigest": "sha256:33ced05712c8bc2f371673238adad5be24c39d1ef17474d717377d63851fcdc0",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -17340,7 +17943,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:f4ff73003552c05c40e23b4a30b2f600a79ebdcb6ca900ad66493b515d2ba992",
+          "digest": "sha256:7f688cd61598e1f122abdb4412ac119abb843a630b9aaaa56645dfb78456c5f6",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -17354,7 +17957,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/htmlhint.json",
-          "sourceDigest": "sha256:9706b9273802e7ca88d00a7d89e62bc4793dc03395875af80440a937e047323e"
+          "sourceDigest": "sha256:fd226687a9dc7c0f283a29c910e8adc18f977d1f736f176ea607f06baa673aaa"
         }
       }
     },
@@ -17453,15 +18056,15 @@
     },
     {
       "id": "hum",
-      "contentDigest": "sha256:08f4aff12e55690743f3efb1746482e68f765986031347219ee7f209245a202e",
+      "contentDigest": "sha256:5453ac8147241b4cc95f32913a21851a9e5b01033ab12dc349a1680824bb5faa",
       "noticeDigest": "sha256:2e0ee281ed7d6fa8aa8a4dab2ea74720cb790e91fa27c4c21ece17da614e832d",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261019.0833",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/brettinternet/hum/main/hum.schema.json",
-            "source": "github:brettinternet/hum@a141417cac9ea731f1e47fb1d42f37e32186b682",
+            "source": "github:brettinternet/hum@46757687ab4c9da8a2a50fe5fe4c967092e34d91",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:e565b4f383c0ca87fe29a545d7e07ccc1097907d67ac141f88662c0b81648d6d",
@@ -17471,7 +18074,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:a4f6fef7b94119a4e7a6438f2c7cb2bc8dc1b72b731138acde15188246d207ed",
+          "digest": "sha256:a0f21eb0966669f4309f4f7c581be6b98b4aa3dcdde43571224b37ee564e457b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 914
         },
@@ -17489,7 +18092,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/brettinternet/hum/main/hum.schema.json",
-          "sourceDigest": "sha256:8bd2dc1a57c5717ec1f96e032ad40b47d1270f45eb9942e5eace51bfee8eee30"
+          "sourceDigest": "sha256:b04695c7328b16e2aa132adbd4033074dec18e28da4f9683682761aa0a56b404"
         }
       }
     },
@@ -18022,10 +18625,10 @@
     },
     {
       "id": "jasmine",
-      "contentDigest": "sha256:d7b2bce9a11ec51b0ea07f6d336e3405ac163d47f9e2392daeda71ba860071bb",
+      "contentDigest": "sha256:3bcc2c574e8d117025a54ee72961db79c481dddc9be1a54c054cc7afd2db63dd",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -18033,9 +18636,9 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:d88779cc83bbfbbea1da3d66b62aa68b66ccd24492104901f37add259b6444af",
+          "digest": "sha256:a2ddbd4c2eace302f95488fc6678a1f34547e81c34fcdf132e25840786a42f66",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
-          "size": 887
+          "size": 915
         },
         "description": "jasmine JSON config file",
         "dialect": "http://json-schema.org/draft-07/schema#",
@@ -18047,7 +18650,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/jasmine.json",
-          "sourceDigest": "sha256:8b42d8ea74d0d2fbb3e4a83ad44764130ef2b04b31e785f95a3e7ecc95f89670"
+          "sourceDigest": "sha256:58d3496c4feba71f5c1f03398bb8acdea4532aac19e1c5f4d44fca6dec9edc84"
         }
       }
     },
@@ -18118,10 +18721,10 @@
     },
     {
       "id": "jest",
-      "contentDigest": "sha256:c3211b9e1e9c6abbfc343783bcc94f57aaa4ae43ed15c46f753e4779d2c52e7a",
+      "contentDigest": "sha256:47c319d3b465d9aed35e9fae670a1cab6f4b9b29e1340f114e1ef68ec7d7fed6",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -18129,7 +18732,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:034ed5e0efe278cc0a9cc05c16c7ee95eaea2995288c60312453a80c7069ba8a",
+          "digest": "sha256:68f172bc377e2f54cb26cda3fdffe97512e12f0af55bf74f0bebe4e6fa2a8563",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -18143,7 +18746,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/jest.json",
-          "sourceDigest": "sha256:c219d9fd441cccc590aa4f90d5d983f71d7e11621e52bf144348ee3f2716551c"
+          "sourceDigest": "sha256:228c7ff2d99b35f8750dba2e29ce732946a2ba5e784a89abe2d3d4b7e48a4cf1"
         }
       }
     },
@@ -18351,10 +18954,10 @@
     },
     {
       "id": "jsbeautifyrc",
-      "contentDigest": "sha256:00d49e0ab8c8dfdc252ab072f322b15ac076081f9474a6f111bbcbd4e1bde41a",
+      "contentDigest": "sha256:03a0090ac9e07da672eeb6633ba8e83a9589d9b74083690fbd5e9be40d011feb",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -18362,7 +18965,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:341bfc6324eaf9876cdda4da4550b87a6928db28ba4ad8750623ed6f687252fc",
+          "digest": "sha256:86a5426485daf6110ae4cb8bb1b424c02d015196ccd69d688e65c32f4bfceec4",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -18376,16 +18979,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/jsbeautifyrc.json",
-          "sourceDigest": "sha256:471e5f800bf4006dfeab5f0c2ce7782421ed9c65d3babfbe96866ebaa0937a08"
+          "sourceDigest": "sha256:6b045ba46ab963c9998be8e0ce3d5d7cb9489ce7e18439c2368a45b9a430f662"
         }
       }
     },
     {
       "id": "jsbeautifyrc-nested",
-      "contentDigest": "sha256:69584e74d7252e676d9b7334aaf1e1cb5ae201e5c655c7c1456ec5404412289d",
+      "contentDigest": "sha256:78c53f9bc04fccf7694c3cba697e591f7fd988862d2a8510aa79369ae6e512b6",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -18393,7 +18996,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:6c2e2327dddc10c093be625f2947b3017d97ed3e11d5b5a14a65be5bd64a4e47",
+          "digest": "sha256:4baa6a5d0994702e004a3242c35498a36f4d28e33cc12f14e7268259fea6e525",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -18407,7 +19010,7 @@
         "provenance": {
           "dependencies": [
             {
-              "digest": "sha256:471e5f800bf4006dfeab5f0c2ce7782421ed9c65d3babfbe96866ebaa0937a08",
+              "digest": "sha256:6b045ba46ab963c9998be8e0ce3d5d7cb9489ce7e18439c2368a45b9a430f662",
               "source": "https://json.schemastore.org/jsbeautifyrc"
             }
           ],
@@ -18513,10 +19116,10 @@
     },
     {
       "id": "jsdoc-1.0.0",
-      "contentDigest": "sha256:edab24bfc56c51ccf061ef1588b82d6f211c618d5aff79c08e2c4d5aed7dc1ae",
+      "contentDigest": "sha256:202f18fb45d83312595809520a6d8d071a89384dcde01ed99222a30d1dc645c8",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261207.1245",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -18524,7 +19127,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:786435d33c3582cce0fc79da12abd7066136d3a81a7c6e0e12c2d5c63cf2801e",
+          "digest": "sha256:35f77cb48ad6097384fe24c0878a000ac3fbb99790e7f7ced1ac19fe2f403596",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -18539,7 +19142,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/jsdoc-1.0.0.json",
-          "sourceDigest": "sha256:f37a6be8346d69d6828c2c56065118138a8f2d95bc521e5adf78a595aca5ba56"
+          "sourceDigest": "sha256:3b8903c5b7df2f24edf4dd37882d45b48f654a7913d46f4413639befc3698b48"
         }
       }
     },
@@ -18640,16 +19243,54 @@
       }
     },
     {
+      "id": "json_schema",
+      "contentDigest": "sha256:07049dec7d85fac15c760dbd7496bbd442d4052ed3474ee1dfd3d68dccee6429",
+      "noticeDigest": "sha256:ef2b6b4b89872bdd8ccee1fe3070b05a85ae69b2693d2ef7e54d5261c7fff605",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/dev/doc/json_schema.json",
+            "source": "github:fastfetch-cli/fastfetch@a129de7eadfc24004954d64aa306f562df5260f5",
+            "license": "MIT",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:f30fab2451411172d78522346e91eae63ef1ea11c3487bc9acd0a68acd8c9571",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:9ebc5e686820236a2c5d95ed4673b7aa76ff2991738fbd0140fab59cbc98bb3a",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 917
+        },
+        "description": "Configuration file for fastfetch, a system information tool",
+        "dialect": "https://json-schema.org/draft-07/schema",
+        "fileMatch": [
+          "**/fastfetch/config.jsonc"
+        ],
+        "id": "json_schema",
+        "name": "fastfetch",
+        "provenance": {
+          "license": "MIT",
+          "source": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/dev/doc/json_schema.json",
+          "sourceDigest": "sha256:bb66cc969a518c0f99ada79b4c044be38b14ee175d725525232a46fe6279de53"
+        }
+      }
+    },
+    {
       "id": "jsonconfig",
-      "contentDigest": "sha256:893fb417a9e6595dd69351a9e8b7f89dba1215df407e84387e8489f30921deac",
+      "contentDigest": "sha256:f40705caec9c36aad9539b4007345e2837d7958af3221f977de06f483b464c2f",
       "noticeDigest": "sha256:1630ae82e37d576cc4255c710d01fe2ddd99128144ab11dceb60180ddb90ba35",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/ioBroker/json-config/main/schemas/jsonConfig.json",
-            "source": "github:iobroker/json-config@5c87ddc2460cd0f9ac319235e490af6b08afee32",
+            "source": "github:iobroker/json-config@2b506c4cfa661ce679ed403736a8c26e36e53690",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:4f1d8e2a6ad41e799b296288cf457da642ba75e1f2f04853b2e06fb2547236f9",
@@ -18659,7 +19300,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:6961d24cd5e2baa18a4e74ad7a1f6d785a1a805aea35f9afc4035a59aa222777",
+          "digest": "sha256:503b6c096c1603b3b09afe35161a1a2dc060b2bd31f0883d7a69da23bc7ece2d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -18675,7 +19316,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/ioBroker/json-config/main/schemas/jsonConfig.json",
-          "sourceDigest": "sha256:db5a8299e56a4d63f25c50d2aec51f69295f0d888019142f82af74eb3d2931a8"
+          "sourceDigest": "sha256:663560abbff0428b5734baaaecbbb8cce9dc38f222f0d2e0c9760e304913e4e7"
         }
       }
     },
@@ -19553,10 +20194,10 @@
     },
     {
       "id": "launchsettings",
-      "contentDigest": "sha256:db7f5c4df36a83dc9f10b881df73fa52e538be0d54c3f9b5ad151d3da96c8ba8",
+      "contentDigest": "sha256:f7c06c321d7bde4babce6363d7f929f7985ac64e70d63325bdd62e11c4528574",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -19564,7 +20205,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:98cd41facc1392afc8114c0a55c3f4482ef260643d0cc6d85ddc9183ab9b4cd2",
+          "digest": "sha256:e93fd083c865821973c11d36419bc534aa7116619eb626c8dc28e535f8027f18",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -19578,7 +20219,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/launchsettings.json",
-          "sourceDigest": "sha256:25ff44df05425c3bffc2337f32478527943c4f41400bc16c5bf7a8a895dce714"
+          "sourceDigest": "sha256:36f034df49aa88d719594c98c2e841080741dcb22ec3c267be4a92fda48b93ba"
         }
       }
     },
@@ -19636,10 +20277,10 @@
     },
     {
       "id": "lazydocker",
-      "contentDigest": "sha256:103af10b9a023c6c501e0690054d11baf41cc67d6b7b936bc77bc7596b129ade",
+      "contentDigest": "sha256:9c96c5f81d4ba42db7e6fd38f6ef9f793d151d0a6c806ee31e7f235118855dd3",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -19647,7 +20288,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:ca2210916401a6b72e5da7fc00e6e0eb89b602d658205bda16783c0d5d4f008d",
+          "digest": "sha256:7b05bde6b1f751921561226a334c5f8ea27517baa4c6f1579a4d73153d023eb7",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -19661,7 +20302,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/lazydocker.json",
-          "sourceDigest": "sha256:23ee3c662d6cb47707365f784aa0c57a5827ffae910e5270c8891008848d623a"
+          "sourceDigest": "sha256:97c48f8c56f0bc7ab3e94259de920c79efee9a62008635cc381580d1534dca7c"
         }
       }
     },
@@ -19861,10 +20502,10 @@
     },
     {
       "id": "linkinator-config",
-      "contentDigest": "sha256:be75cf0b38c25347a91814737b02e4c4eec5cb7f5fc70d07d6c31034cd8e6d10",
+      "contentDigest": "sha256:42be72400d12ec299bbe08ccdce7609fcec63f9f4fcbbf061778433d544c0b6f",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -19872,7 +20513,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:fc8e1d64f48f9a81e828461dd2c6feb1af86c79f3ce4e0b7b83f22f83abb5fb5",
+          "digest": "sha256:1724bd527a08f045c31f1fd145ccdec653839450e866376d42252f4a862dfaf6",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 887
         },
@@ -19886,7 +20527,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/linkinator-config.json",
-          "sourceDigest": "sha256:0b1071681c8c486a78ecb9d5394085f3e31bb0bc11275ddd689dbadd7871a9e3"
+          "sourceDigest": "sha256:c00998ef64e81bdf6b16f81419b4e6ea31377eaad3594b19389a02113c31551e"
         }
       }
     },
@@ -20025,6 +20666,45 @@
       }
     },
     {
+      "id": "lip-compute",
+      "contentDigest": "sha256:e94f9e366cc21a883ddb6fad83e28a0d06e09b18bf9615d23b55e088e2bacac3",
+      "noticeDigest": "sha256:a860e99926fe72a6ea421b1d91c2d076a4a63b880ef1bae1a63e6f92d979e219",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/lip-compute.schema.json",
+            "source": "github:presencis-com/bom-schemas@83c347ff25088698863442846c51a5a1422a0506",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:764b0e281b66af664651ea42e596344492c0d3fbeaa2e014d9b0f10e5b0677ba",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Presencis Hardware-Attested Compute, Energy, Memory, and Parity Receipt (presencis-lip-compute-v1)",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "fileMatch": [
+          "*.lip-compute.json",
+          "lip-compute.json"
+        ],
+        "id": "lip-compute",
+        "name": "Presencis LIP-COMPUTE",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/lip-compute.schema.json",
+          "sourceDigest": "sha256:09f07d392c271b5c87eb5aaf3c0d99bbaa772d922a7698683540652b46656266"
+        }
+      }
+    },
+    {
       "id": "liquibase-3.2",
       "contentDigest": "sha256:f9edc4278c740198ab0ead23206460c8fb612c23da6d1c7067fcc2a3716b9143",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
@@ -20089,6 +20769,45 @@
       }
     },
     {
+      "id": "living-vsbom",
+      "contentDigest": "sha256:fb13c5a7ddb1c051bdb06fd1895ba2c8d1c15922ea64b4f8854fa151f4d5f889",
+      "noticeDigest": "sha256:a860e99926fe72a6ea421b1d91c2d076a4a63b880ef1bae1a63e6f92d979e219",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/living-vsbom.schema.json",
+            "source": "github:presencis-com/bom-schemas@83c347ff25088698863442846c51a5a1422a0506",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:9bfafcc3b4dfe7ba16c11cbf7fa5674a276152372d878eab9e86078b8f75f08b",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Presencis Living Verified Software Bill of Materials (presencis-living-vsbom-v1)",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "fileMatch": [
+          "*.living-vsbom.json",
+          "living-vsbom.json"
+        ],
+        "id": "living-vsbom",
+        "name": "Presencis Living VSBOM",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/living-vsbom.schema.json",
+          "sourceDigest": "sha256:043a6c873d864b9f379771c4f6dfa6a9dfe550b93131a2915542b84bb28dbc66"
+        }
+      }
+    },
+    {
       "id": "local.settings",
       "contentDigest": "sha256:c1c12b90ab22feb7d0046dafbff32cd8bb5267056b6e5351bc9a5cb09ebd6c8a",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
@@ -20121,10 +20840,10 @@
     },
     {
       "id": "loki",
-      "contentDigest": "sha256:9f01ab47ba169afe53af2377e9ff566f37219c95d1a2f1acfbc0fa97d0ca9acb",
+      "contentDigest": "sha256:61391c35bd9ccee257c57f3564f5cd62ccb954f4baca946cef2ab078d43e939c",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -20132,7 +20851,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:2adc056fdfbca251c52fa608a727c060c8210b9a5f7efa1baa004c6f9f245b9a",
+          "digest": "sha256:23bd72b825ec593681d545ed7eaa3ab7f0b897ca0b5ded19afc60185c0aef946",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -20147,7 +20866,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/loki.json",
-          "sourceDigest": "sha256:9a1a7678e457152340ac54d8d3cfb03a936171a7a62db7226848e4151ec927d5"
+          "sourceDigest": "sha256:801497cc16cc93a7c283fd378cc044dc58d595fbadabac4a9512677544c5c698"
         }
       }
     },
@@ -21210,15 +21929,15 @@
     },
     {
       "id": "meltano",
-      "contentDigest": "sha256:3260d99d585edcacc746de42aa3d20d009e7e03199a4de8c1984f0d74ae1a052",
+      "contentDigest": "sha256:238a5b32e67289b1e49159918ac145ff70b806f3121b016354a4007e1d8e6e4c",
       "noticeDigest": "sha256:91139574b433b2d484bffef8ae0caa3d74883e339d78535eecc9095158966ea6",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261026.0836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/meltano/meltano/main/src/meltano/schemas/meltano.schema.json",
-            "source": "github:meltano/meltano@6c58634959a5ca23054795b483bc0c504900f270",
+            "source": "github:meltano/meltano@b769f8615ddc1b295a7c9a4df948c73c046ec3d6",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:6ede9972f7bc423fdfaaedd6d8b777f4f6832b703b1cfe777e470c7a6d2e2742",
@@ -21228,7 +21947,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:cae204fb4560e97b713975dcb6d466d81983afcf3f90d5956763911600909842",
+          "digest": "sha256:eecfbe88f0153ac04bd56d09f60f847417131b11b87e3a766f173a6e47aa3102",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -21244,7 +21963,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/meltano/meltano/main/src/meltano/schemas/meltano.schema.json",
-          "sourceDigest": "sha256:cc4b01929310a69544ded81ebb4d48514e9edcb1e5dac8aa1798eec4a8381cdf"
+          "sourceDigest": "sha256:a371e7ae63f062c0c24e63e3f97fc87baefb769f16fc69b7d146749fca0254b2"
         }
       }
     },
@@ -21387,6 +22106,45 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/metaschema-draft-07-unofficial-strict.json",
           "sourceDigest": "sha256:9c4f52bb59ba8037be0210f9ca1a23dedb571e586573850af011f85e3e434436"
+        }
+      }
+    },
+    {
+      "id": "metered-receipt",
+      "contentDigest": "sha256:480aea4a25bd0735c8682eb6e8d0b584eb33a112e534f8e7a669045b785860bb",
+      "noticeDigest": "sha256:a860e99926fe72a6ea421b1d91c2d076a4a63b880ef1bae1a63e6f92d979e219",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/metered-receipt.schema.json",
+            "source": "github:presencis-com/bom-schemas@83c347ff25088698863442846c51a5a1422a0506",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:218b986c3546e2be3d76d39553e4277a5dbd189bfde35607606012925d781bd4",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Presencis Non-Custodial Spend-Cap and Delivery-versus-Payment Receipt (presencis-metered-receipt-v1)",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "fileMatch": [
+          "*.metered-receipt.json",
+          "metered-receipt.json"
+        ],
+        "id": "metered-receipt",
+        "name": "Presencis Metered Receipt",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/metered-receipt.schema.json",
+          "sourceDigest": "sha256:da52749fe9fcab1fa61d373206a13dba6d8102f5efd057a6b852d814b7d63b13"
         }
       }
     },
@@ -22195,15 +22953,15 @@
     },
     {
       "id": "mirrord-schema",
-      "contentDigest": "sha256:be8d8ae7a872dfbb97e792bb70afba456ddcceeae8a18ab477b86471c5bb3764",
+      "contentDigest": "sha256:63459c56ebda6e8eb17b819a7b81b42965e455d8ed8142d1362f29c3a0ab650d",
       "noticeDigest": "sha256:3c0b1d4a543a60448d2bd034ba086b92f94adc40f3f566056fae6d2340df1422",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/metalbear-co/mirrord/main/mirrord-schema.json",
-            "source": "github:metalbear-co/mirrord@36ed0ab8bb4507a200268a66d7b545b3ce90c47f",
+            "source": "github:metalbear-co/mirrord@589b99671f0e0b2a95887628ddb7021b6a77415a",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:ecf4bc43b83952289aa04c98b2ed293db74eb9ea7a3f7db7e1326809434b69a6",
@@ -22213,7 +22971,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:c9d3390316cef16bf4000d62d515f07c846571619761652bc92f5167c988ff4b",
+          "digest": "sha256:e0e75d82a77390bdff67188affacd82d4882d018ab4da17ae0ec884f4b95b917",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -22230,21 +22988,21 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/metalbear-co/mirrord/main/mirrord-schema.json",
-          "sourceDigest": "sha256:429e128f4e2d5e3863f407063e5ed05547fdce04fccd8c577774e35e0e1fd9aa"
+          "sourceDigest": "sha256:266ba402b92bcc1c4d66e4a19d060924dabdf65fddeb069e3d26d4a7c4ec2d0f"
         }
       }
     },
     {
       "id": "mirrord-up-schema",
-      "contentDigest": "sha256:ea615d67c165fa3da2241e77aa49c58e117488e19d9bff78d6b4962ebdc7a345",
+      "contentDigest": "sha256:df79096f4d3d2f698d839aedb193f67a56b4c91989b3e25abcabe2535079dead",
       "noticeDigest": "sha256:3c0b1d4a543a60448d2bd034ba086b92f94adc40f3f566056fae6d2340df1422",
       "firstRevision": "20261019.0833",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/metalbear-co/mirrord/main/mirrord-up-schema.json",
-            "source": "github:metalbear-co/mirrord@36ed0ab8bb4507a200268a66d7b545b3ce90c47f",
+            "source": "github:metalbear-co/mirrord@589b99671f0e0b2a95887628ddb7021b6a77415a",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:ecf4bc43b83952289aa04c98b2ed293db74eb9ea7a3f7db7e1326809434b69a6",
@@ -22254,7 +23012,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:c4e45386ab59721c8a7d51051ce193ab0483022ecb8a09518c61aa4cc72a1081",
+          "digest": "sha256:b719ac182e66d7b2ba3d4e1092f3a35e813d67cf41b7ca0f4ff159f9681aa70d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -22269,7 +23027,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/metalbear-co/mirrord/main/mirrord-up-schema.json",
-          "sourceDigest": "sha256:8760e096a56dcbd173a83c0a445cd88772fa77ba5747af6789225d61f2e97ee2"
+          "sourceDigest": "sha256:daeb98fe4eebb92392ddd80501a45da1b8485a1233b8e160074307eca44a2300"
         }
       }
     },
@@ -23455,10 +24213,10 @@
     },
     {
       "id": "nest-cli",
-      "contentDigest": "sha256:6a8918bad60459234c8313e1bdd0e5dc455160f8529b168ec3c429c6d380d055",
+      "contentDigest": "sha256:8dc5e69db017d54ebf765b8ac7cada0f72f1ed505b30f888ec624bbea41843eb",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -23466,7 +24224,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4e60978e536d2ea6bd0f36687503826cc5599d9c3a6f2554d7f2718a38e53b63",
+          "digest": "sha256:a830bf8b4001fd0bcba5281085e01fc8ddf686b61d9566f01915ad6f2aff2cdd",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -23483,7 +24241,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/nest-cli.json",
-          "sourceDigest": "sha256:5bab79a687f14b1c147aeafb7eb0491a845d13b0bd6904abc26b08a819794361"
+          "sourceDigest": "sha256:1ccda475a140b565e5cad0406417015484203a693c671d72e81325ba46cfad1d"
         }
       }
     },
@@ -24357,6 +25115,37 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/nycrc.json",
           "sourceDigest": "sha256:f4a13662d4d8c3d90b4e856497a1ec3c82216b52a2ee71d206a93af2dfa5936a"
+        }
+      }
+    },
+    {
+      "id": "obsidian-base",
+      "contentDigest": "sha256:a786a5eb63f2072f80c3668fab09acdb69e0f12d9548b2eddf6798ebeec87cf4",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:b141f66e308486ab4143c34becd1ee14136652be6ac386d3f259dc500620a1dd",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Obsidian Bases view, filter, and formula definitions",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "*.base"
+        ],
+        "id": "obsidian-base",
+        "name": "Obsidian Bases",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/obsidian-base.json",
+          "sourceDigest": "sha256:0f9f1197479995b4748a476d7cedfbda52cf0477c03a6bee276ab2fdfe46687a"
         }
       }
     },
@@ -25302,10 +26091,10 @@
     },
     {
       "id": "package",
-      "contentDigest": "sha256:d1705db73d30c260012c4c3ee75a9c177c52d5d8bd611652438c4c844c76fe9f",
+      "contentDigest": "sha256:e5dd845134d22ef4a7593c0b5e78bf937828345b3ba2c0c6ccb8d1540b3501fe",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -25313,7 +26102,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:c7b967e6fe157874a7bebd86bb27a87a647604f7ef99f2729908ebaf69a873e6",
+          "digest": "sha256:300f8bcf94423a0f72f32895e8b50ede0292a00e9c719f964697f3ddb0bf14ff",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -25356,7 +26145,7 @@
               "source": "https://json.schemastore.org/semantic-release.json"
             },
             {
-              "digest": "sha256:5feb9c99779b66aba85f754e4f293d279ca36561c675e959116df8ac426c2115",
+              "digest": "sha256:2951ad3276f35802689548c028bc589aa60a63f7b26efebbd35ab3bd186d6c48",
               "source": "https://json.schemastore.org/stylelintrc.json"
             },
             {
@@ -25713,15 +26502,15 @@
     },
     {
       "id": "pairrun",
-      "contentDigest": "sha256:898100fcbb715f693232503af81f15c94df7b1fbf7fac7d6343adf9dacc554f8",
+      "contentDigest": "sha256:c1eab03d0166d7261f07a482e81ecd18639e5c3e329b350783c246d54af53203",
       "noticeDigest": "sha256:86a794698ecb56c4dc9254d1ca6fbf497ed912ac14c9e69d7ce306c4f0d4c811",
       "firstRevision": "20261221.1009",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/abhinav077/pairrun/main/schema/pairrun.schema.json",
-            "source": "github:abhinav077/pairrun@7f5f466d9a07cbf4fcbea4e019f3a18ab685358d",
+            "source": "github:abhinav077/pairrun@7dbdec906c33a4ad54823888006eb3118070fd12",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:5911468f0af08253f4cc5055a4b859d82c29287cc40d3d749fe04060d42e26df",
@@ -25731,7 +26520,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:d172333ed797f7d85a205f5ccd4a2bfb42c6d98233ee2c5caccbe0815676e5bc",
+          "digest": "sha256:d87f523b7f50a33cae04965bca63b9afd0d3036e76882a6ebad7c5c65c1e3320",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -25745,7 +26534,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/abhinav077/pairrun/main/schema/pairrun.schema.json",
-          "sourceDigest": "sha256:11f4e1a62c56b5e43035aedc7b700efd027bbfa0938a1a59c785652bef3e0c37"
+          "sourceDigest": "sha256:650607304b96cbd9fb945d91c73fe1f902827c015c2f93baac3d135d62a12338"
         }
       }
     },
@@ -25953,10 +26742,10 @@
     },
     {
       "id": "partial-pytest",
-      "contentDigest": "sha256:3d7a138fbfc6930eb083e0addddd5f91c84e08e0bca4e9cdd05e8318bc8f058f",
+      "contentDigest": "sha256:17acebd67dcf98b3b9761ed341b2705d66661beab4c69da8869c277e9c7a3334",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -25964,7 +26753,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:c9e5382c4b880f39eccf9eb3c878a466e42cdaa190347dac79e03f3dd8295c19",
+          "digest": "sha256:3590d7a081364181dd6edcd4dc8e0c1702c28b00ae621bfae61afd36a0780554",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -25975,7 +26764,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/partial-pytest.json",
-          "sourceDigest": "sha256:a649b1035eb5ae9038115ce0f5a82cd04ba0b9846267ae8ef817a34936de79b4"
+          "sourceDigest": "sha256:ce5150eb091ac4408f28b6302d06d5807472cac686c535b508527d8f36f43b51"
         }
       }
     },
@@ -26128,6 +26917,37 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/pep-723.json",
           "sourceDigest": "sha256:7820fdcaef902908b00aa355db9e5a070b0870645993f0d2e91cf68e2f7afd0d"
+        }
+      }
+    },
+    {
+      "id": "periphery",
+      "contentDigest": "sha256:cf6cd9f3cb1f0e4bb6dd650c0be9f4fee48d32fb41c13741e231ada561c1945a",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:e7659510ed629462a336d0471d018ef2dec7629500435ba2e49bb27ec09cb3d1",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "Configuration file for Periphery, a tool that finds unused code in Swift projects",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          ".periphery.yml"
+        ],
+        "id": "periphery",
+        "name": "Periphery",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/periphery.json",
+          "sourceDigest": "sha256:57c3d76d741c1e3cf91e4110b78c38904159be3ac68dea30bc7582e2f94e904d"
         }
       }
     },
@@ -26321,15 +27141,15 @@
     },
     {
       "id": "pgxgen-schema",
-      "contentDigest": "sha256:25b51852cc157bb4d6eb3d5abf24b2c3878979cb45da68582a1be29a50465b6c",
+      "contentDigest": "sha256:0686dd6cabd36c7fa48f8aaaeba6cd8bc6bea32100d5a027dbe76e9beacb6085",
       "noticeDigest": "sha256:ae47458e81e14e375fd2df9619604274baaaa4a4e5f1c113c9d4d5e6ce57583a",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/tkcrm/pgxgen/refs/heads/master/schemas/pgxgen-schema.json",
-            "source": "github:tkcrm/pgxgen@50cf4584132fa52aed3585242aa20db8ad3a13e0",
+            "source": "github:tkcrm/pgxgen@b6dc279d0baa585ef950b1ae100250bca337eca4",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:932f5e7a140095881befb01bd9c321b556c5a51f4dd54e1e94118c1f4211fe2e",
@@ -26339,7 +27159,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:c131b1647c3113613a6b25f5976ecb20046a89de575f3f3ebbabb9f0f0817a95",
+          "digest": "sha256:e810d945f511d72fa4494f22881f5b9d07512b5849eadfb809081c9beb99642b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -26354,7 +27174,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/tkcrm/pgxgen/refs/heads/master/schemas/pgxgen-schema.json",
-          "sourceDigest": "sha256:e7870c1ca56d8b767d116ce6ca1deb433e88e7db3a025368d7835977438cffda"
+          "sourceDigest": "sha256:17ec04f0e8f368d6d799095b8f1cc9c44f0afcd081fd7f9e3a930565d6538c35"
         }
       }
     },
@@ -26689,10 +27509,10 @@
     },
     {
       "id": "pm2-ecosystem",
-      "contentDigest": "sha256:c8abe15bb6024da8caa11eeed77ed7b007b1f641996aff1a5967752c9c71b7e7",
+      "contentDigest": "sha256:da08896af8ab496b5368fec3186f4608378b2902789c039ccffdfd3e7850b89a",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -26700,7 +27520,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:6370ff857dddbe97e36ab64621c6b9c04b3752ac5b3a444d7725a8ecdace65a4",
+          "digest": "sha256:595194364d0c48f5d5d4ddaa4d257b75eb259c4011f4d6d4dcb3b1142ec31c97",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -26719,16 +27539,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/pm2-ecosystem.json",
-          "sourceDigest": "sha256:90075af3ed7a17bd88956e03414dfe3ee75ecd7422ebc80aafef4a4fb51aa88d"
+          "sourceDigest": "sha256:2750490c93434e27dc0d0c6f4f3cc5cf9f40385e1fdb642ae9400b6edbd42d13"
         }
       }
     },
     {
       "id": "pnpm-workspace",
-      "contentDigest": "sha256:5c86d03a15f2522b6a922241e3e04dfae16296867ad1a2b6632d6d405a5b1635",
+      "contentDigest": "sha256:6c7157cf94d6324b0788a3f343bcde23bdb30a994fcdc83d32e50b53adbe57fd",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -26736,7 +27556,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:3eabdae78abc9fe199adbedec6f8f951ff6b8caa7ca65ed9a5f20c6f0f17c7ee",
+          "digest": "sha256:fceb4515524b15bae44f289f68df918ca7b04765bc1cdaba44abac41023398ff",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -26750,7 +27570,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/pnpm-workspace.json",
-          "sourceDigest": "sha256:c831c239db8dfd1f9532e87d3d37a2d3911b4629ddb996b4b8133a3dccaf75dc"
+          "sourceDigest": "sha256:f8798e5a6431a12e4d47190a93e19c075b3869509987af75bc727ee9fcccd765"
         }
       }
     },
@@ -26787,10 +27607,10 @@
     },
     {
       "id": "podman-desktop-extension",
-      "contentDigest": "sha256:8103ebc799ce6e3e0e528b79c3616412d33d2bee77ce797e6e07ed2336227fe8",
+      "contentDigest": "sha256:44ba11d71e3506de402e3ac3db0ee599a144252bfc5dd41274d76fc9059e54b6",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -26798,7 +27618,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:ae69eb4c5b05fd9199184689cff72bb362a8cc57734125625204437acee896fb",
+          "digest": "sha256:85b25934df68a901617a9b8f76ce74d062ebafa30599e26211d4c05a5b7c80d1",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -26841,7 +27661,7 @@
               "source": "https://json.schemastore.org/semantic-release.json"
             },
             {
-              "digest": "sha256:5feb9c99779b66aba85f754e4f293d279ca36561c675e959116df8ac426c2115",
+              "digest": "sha256:2951ad3276f35802689548c028bc589aa60a63f7b26efebbd35ab3bd186d6c48",
               "source": "https://json.schemastore.org/stylelintrc.json"
             },
             {
@@ -27625,15 +28445,15 @@
     },
     {
       "id": "project-raw-githubusercontent-com",
-      "contentDigest": "sha256:c6a58f966c7de4bd22facf753948fd85f567c8d5f19f701c5e6fb574beee6c07",
+      "contentDigest": "sha256:fd4952cc57540a90bae601c7b06f42a79fb04872f3dde9cd1908b5c7e117b1c6",
       "noticeDigest": "sha256:ca64f93c4e2c4b1e50d1ef16ae756ee36c1a3ed21e8f37e4f81955961a8562d2",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261116.1043",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/schemas/project.json",
-            "source": "github:ast-grep/ast-grep@22d84c44939dd93a128d2b29fd860563d86d4d92",
+            "source": "github:ast-grep/ast-grep@bdf1dfd54cc952fe3ca0003410627359b24a19ee",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:81471889c77b2161a3e4dcdb1b2e6ca382e485766132d92d5fe1d7497e7dd2d9",
@@ -27641,7 +28461,7 @@
           },
           {
             "url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/schemas/rule.json",
-            "source": "github:ast-grep/ast-grep@22d84c44939dd93a128d2b29fd860563d86d4d92",
+            "source": "github:ast-grep/ast-grep@bdf1dfd54cc952fe3ca0003410627359b24a19ee",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:81471889c77b2161a3e4dcdb1b2e6ca382e485766132d92d5fe1d7497e7dd2d9",
@@ -27651,7 +28471,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:9d4eeba2af7efb74ce82527e8c38ba0affa88d48fd0b1f045fc391d1b8b4d01a",
+          "digest": "sha256:986c4c39255158aece05ece92b753c4d691df8855cc3d60ee77ecf266cd72854",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -27666,7 +28486,7 @@
         "provenance": {
           "dependencies": [
             {
-              "digest": "sha256:f7bc52696200e7c75700ccbc95ca25993373c411f2b3ab2a1914b2a482b94d3c",
+              "digest": "sha256:801af81d38712fd8612bd407c5c6182f774c91bb91db5d64df0a36cc676da940",
               "source": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/schemas/rule.json"
             }
           ],
@@ -27778,10 +28598,10 @@
     },
     {
       "id": "prometheus",
-      "contentDigest": "sha256:aa1de8cf6332ce6522134e618e2a2047942deb00da9244c1ce52e17c5c76dd1e",
+      "contentDigest": "sha256:d4f3376e2a106b5703cc60bbd64fcaf83a5bd8f2d4628c160da08aa6b19ec5ea",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -27789,7 +28609,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:f76b67dd177eb2146e2e8293c5b7e00e01b8d1dc3b91bb237dfe0ed647ff7dfd",
+          "digest": "sha256:965af85e6e1f4e7d72d5febb8ffb27934c3b304cc610fe7c25726bb168025de2",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -27804,16 +28624,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/prometheus.json",
-          "sourceDigest": "sha256:ff34b7e2de6597fa590feccd2f6875f19fe32aa8f20a0d7d66aaba034fc36355"
+          "sourceDigest": "sha256:476529897ce2597945e669025089d046348828584bef54b322f878f77a246e52"
         }
       }
     },
     {
       "id": "prometheus-alertmanager",
-      "contentDigest": "sha256:c7719892c3502140274df5193a14e752c80edb6274c86208b96103e0293a2448",
+      "contentDigest": "sha256:404a472a6c1ab4997f24db622abe70886c0c645bffdb90cf0811392ebb9b4758",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -27821,7 +28641,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:a6b440bc064b7101bc990fa8f9d0932a4821f551ea2fb7d37c2517180a7240ee",
+          "digest": "sha256:c79f7a2c428a401a4990aea8c37e59bbb2e09011d39c6b611934144fc9b37416",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -27836,7 +28656,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/prometheus-alertmanager.json",
-          "sourceDigest": "sha256:778e17db8ca210311321d0c4c113a67aeac38e550db350d7fd37f29d82b6e817"
+          "sourceDigest": "sha256:0cd3ad47a1747c74e90aa1243e7b073fc38c51018af60ad18c7c702aec645c48"
         }
       }
     },
@@ -27880,10 +28700,10 @@
     },
     {
       "id": "prometheus.rules.test",
-      "contentDigest": "sha256:d7da018ac8de273c078878d61eacb16bf4c53eda64c944e7e90d171bde248204",
+      "contentDigest": "sha256:9e93caba86a76c635acdb9b9abc06c896ff09afceb280342bfb3eda569954236",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -27891,7 +28711,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:8044ffa2ba9ce09fa2befe7c343858fe56e5f6288d92ab766687b2d932984c85",
+          "digest": "sha256:f001af54b21031681ba50f95bbd8a0115fae464ace28f2b6586bddb6c5ddb28f",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -27908,7 +28728,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/prometheus.rules.test.json",
-          "sourceDigest": "sha256:81f29b17872324b5a20bae6817dff0ce2542192849f3240ae6a08de7a7662b69"
+          "sourceDigest": "sha256:f23cedd77402f1270e2d65c53c78244b00510a428cfa73975b9ad22bedd2da17"
         }
       }
     },
@@ -28231,6 +29051,44 @@
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/pylock.json",
           "sourceDigest": "sha256:c521c17de89344ff8e709f4ef8f7d360169040a1e1b3c3e66d335823cadd7fd9"
+        }
+      }
+    },
+    {
+      "id": "pyrefly",
+      "contentDigest": "sha256:1fbd0be79a2aad8b6450a1d4c8e673db021ae0d53cd3c0df5a0a7124b1511723",
+      "noticeDigest": "sha256:3aa5d4653a306d053d1b77b48b465e90fc53609b06c0306529ba3b3ac49cabfb",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/facebook/pyrefly/main/schemas/pyrefly.json",
+            "source": "github:facebook/pyrefly@e35eafdabbf257d9b299988e4adaeaa013cb2c6b",
+            "license": "MIT",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:52b2d84e320f12444c2f0a0eb4b32444273cdd2e63bc88bcac90308eab0b4675",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 915
+        },
+        "description": "Configuration file for Pyrefly, a type checker and language server for Python",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "pyrefly.toml"
+        ],
+        "id": "pyrefly",
+        "name": "Pyrefly",
+        "provenance": {
+          "license": "MIT",
+          "source": "https://raw.githubusercontent.com/facebook/pyrefly/main/schemas/pyrefly.json",
+          "sourceDigest": "sha256:da942d2eae734e75432b2eba157f104472b813f37c673112e8da7b86d7f4c6b9"
         }
       }
     },
@@ -29361,6 +30219,47 @@
       }
     },
     {
+      "id": "rivet",
+      "contentDigest": "sha256:1c02eafa44509f5a3ad15b2c2f165b2d60719797e3f74677bd1e94c991bd9a03",
+      "noticeDigest": "sha256:65ed0e99ac9551ceb3e869a7706a96c6a3bf0584dcca5dbf137b9cb1b7aa244b",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "detections": [
+          {
+            "url": "https://raw.githubusercontent.com/rivet-dev/rivet/v2.3.10/website/public/rivet.schema.json",
+            "source": "github:rivet-dev/rivet@957d4e482f404913ca1955d8ecc357533f6fd081",
+            "license": "Apache-2.0",
+            "licenseFile": "LICENSE",
+            "licenseDigest": "sha256:2c7d79889adad9d9872d0edd71e7199aa0db93c635b6015819843861ec74abd2",
+            "verdict": "allow"
+          }
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:535f78e7f45dd4b404e5284429241a706e1b75fecd5f4ee21ee2eb0fb1544678",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 916
+        },
+        "description": "Legacy Rivet game configuration file",
+        "dialect": "http://json-schema.org/draft-07/schema",
+        "fileMatch": [
+          "rivet.yaml",
+          "rivet.*.yaml",
+          "rivet.toml",
+          "rivet.*.toml"
+        ],
+        "id": "rivet",
+        "name": "rivet.yaml (legacy)",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://raw.githubusercontent.com/rivet-dev/rivet/v2.3.10/website/public/rivet.schema.json",
+          "sourceDigest": "sha256:60eb4dee58ccd3109aad00aea2035f0f87eb020bb0a264de663b07d99f225380"
+        }
+      }
+    },
+    {
       "id": "roomodes",
       "contentDigest": "sha256:731a6f3541d42004ee4c1c17e17ea74433708c8ddf12a47c537d39bff70175f0",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
@@ -29465,6 +30364,37 @@
       }
     },
     {
+      "id": "rovo-cli-mcp",
+      "contentDigest": "sha256:6fc561c28dcec2dbdfb66eee65dc310bb2a56f91c311c243696deafb9e8368d5",
+      "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
+      "firstRevision": "20261228.1055",
+      "lastChangedRevision": "20261228.1055",
+      "licenseDecision": {
+        "rules": [
+          "schemastore"
+        ]
+      },
+      "entry": {
+        "artifact": {
+          "digest": "sha256:718863de5bc4a7d0f375ede337ac9c924f625de02cbd560c7b877d7e962d369a",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 887
+        },
+        "description": "Model Context Protocol server configuration for Atlassian Rovo CLI",
+        "dialect": "http://json-schema.org/draft-07/schema#",
+        "fileMatch": [
+          "**/.rovo/mcp.json"
+        ],
+        "id": "rovo-cli-mcp",
+        "name": "Rovo CLI MCP",
+        "provenance": {
+          "license": "Apache-2.0",
+          "source": "https://www.schemastore.org/rovo-cli-mcp.json",
+          "sourceDigest": "sha256:23ef7fd96d8d989c42a9ac52d39b0db5b8657c0ac3844766b97181e03406b01b"
+        }
+      }
+    },
+    {
       "id": "rudder-techniques",
       "contentDigest": "sha256:4337e652e308e60492d7cb4580ecf7c3caf0b38576157da0dda1e41e4bd87232",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
@@ -29530,15 +30460,15 @@
     },
     {
       "id": "rule",
-      "contentDigest": "sha256:62e1f03a8bd58a67ed2a7e2b687a06bc168bf1f1e23a586c6b691441439a0f99",
+      "contentDigest": "sha256:b601a6c1a8d242c1b2da5758c63a1098c2872c34e0773350890d8da4473be1c5",
       "noticeDigest": "sha256:ca64f93c4e2c4b1e50d1ef16ae756ee36c1a3ed21e8f37e4f81955961a8562d2",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/schemas/rule.json",
-            "source": "github:ast-grep/ast-grep@25334496c105c9c728f0a6024f3d164aed40cacc",
+            "source": "github:ast-grep/ast-grep@bdf1dfd54cc952fe3ca0003410627359b24a19ee",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:81471889c77b2161a3e4dcdb1b2e6ca382e485766132d92d5fe1d7497e7dd2d9",
@@ -29548,7 +30478,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:19f28a2c0b3c42161d0609e5556e775c6c919fd779a827854ff647b937c55095",
+          "digest": "sha256:1ab5efc8e81076e529d07a96c56b07ba0946af9e0fe336f88be0089523cdd6ac",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -29569,7 +30499,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/schemas/rule.json",
-          "sourceDigest": "sha256:f7bc52696200e7c75700ccbc95ca25993373c411f2b3ab2a1914b2a482b94d3c"
+          "sourceDigest": "sha256:801af81d38712fd8612bd407c5c6182f774c91bb91db5d64df0a36cc676da940"
         }
       }
     },
@@ -29614,10 +30544,10 @@
     },
     {
       "id": "rumdl",
-      "contentDigest": "sha256:40635a37dd29cdc30b7a59baad2dfe49a5b543965eb00042a13e459f4435e603",
+      "contentDigest": "sha256:3f9dc56cf06645ca41b7d42de3053184ed402f9e51e06060b1359c65cc64128c",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -29625,7 +30555,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:e4d7c1f4f2954a5129a6189c1ec7a21cc497820330a057b8db6292cbb7be2c7d",
+          "digest": "sha256:be14b988c57e6c4b8b243d8ef5419199815c3626e06c5cab2bc2319a215ec788",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -29640,7 +30570,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/rumdl.json",
-          "sourceDigest": "sha256:aea5bec98bfa5718fe35692ba5991edd96abfba0e6a952225c12a55d062adac8"
+          "sourceDigest": "sha256:389b6936125c4bf68bbcafca9d5d8ab1fb858021f46be18a1c9227d58661a933"
         }
       }
     },
@@ -30601,15 +31531,15 @@
     },
     {
       "id": "schema-14",
-      "contentDigest": "sha256:357b535474a9363df4d6c645de8d3ee7ecd328b48f84ec3e0da5ef1a6afbcb5f",
+      "contentDigest": "sha256:ca71fddf83662f1b4b93f7178e9ceaec0176851ef1448b08e75262b8c6a103ed",
       "noticeDigest": "sha256:08cbd62d9bfd7e0bb7c89a2fb35548f2a56117700ddb435bf6f6f3e3f7ae19c9",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/argoproj/argo-workflows/master/api/jsonschema/schema.json",
-            "source": "github:argoproj/argo-workflows@f40c42aaa37f323c80fc10bc245bffe1d912d676",
+            "source": "github:argoproj/argo-workflows@5f1984c0e85f7290b1275a0eef5eccd4e18cd4b4",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:c996fc213c94f4a4a838407d355b081226caa7b103a4f239bb87fb8f1d8e3a60",
@@ -30619,7 +31549,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:540806b40d41832f27cb33e481ed8c36c422a205ad3ff4e52cd8a22fd89ca8bd",
+          "digest": "sha256:554d1c386a3a48f30db3b2e19d1f490cd0f3b6300e1e1dfb6f3fe357536b1d4a",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -30630,7 +31560,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/argoproj/argo-workflows/master/api/jsonschema/schema.json",
-          "sourceDigest": "sha256:61b0f56b3476a9482424956305b1516a6070774ea41ed5ff4a01818e08429f61"
+          "sourceDigest": "sha256:0e2b8599acb3a2ff4a0a62de04690ebbdf33e9730e115eb6abdcf587677e1e45"
         }
       }
     },
@@ -30848,15 +31778,15 @@
     },
     {
       "id": "schema-2",
-      "contentDigest": "sha256:660363a2e075a4d4b1d77382b94837f8075058110e0826d2e24d050184f5b0a3",
+      "contentDigest": "sha256:e4b1bb24cfc11b97798a30994e948043f6f66a94e25f68467243e9b4f1f80a96",
       "noticeDigest": "sha256:006929a30edfc7d32d8a607b495f289ce177b584853efa82dcf341e16511f3f0",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261130.1301",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
-            "source": "github:jandedobbeleer/oh-my-posh@ae06996669b885e315a66af8900d185838a4f97f",
+            "source": "github:jandedobbeleer/oh-my-posh@a042f4f41d67899ba7b0de0e94712ad808517443",
             "license": "MIT",
             "licenseFile": "COPYING",
             "licenseDigest": "sha256:a5308c4e51268229a039ec4ec9a251a4cdb89d9380383e6e13aeba64a74f19ad",
@@ -30866,7 +31796,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:119ae99bc8918e811fb716b89812954f562b2adb86359e6a9234e5e9c5f39584",
+          "digest": "sha256:7ab60ef6800a81b6ded18d9ff8c8814feda88385922cc04dcb3a70babe05078d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -30883,21 +31813,21 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
-          "sourceDigest": "sha256:a429b6ad07a197b483a3ce83653653331157720937c4bf294608cea56f1e0184"
+          "sourceDigest": "sha256:d78ba7d40b350510406451480f50ce54d93cacf5ccd30ef95b81e0dd3ba90696"
         }
       }
     },
     {
       "id": "schema-20",
-      "contentDigest": "sha256:dbcac3289e5ce3f6c582eb90ac22f9c25c42c80fe5f0035ea6e192555149817b",
+      "contentDigest": "sha256:798a732c6465e59de659f70ff34044f752796464dabd4fdfd84bbecaca0fa154",
       "noticeDigest": "sha256:90afe63129fa7f7a687caa3505c901d2f3d36392429e9ca1098c7b952ce17bea",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261019.0833",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/ddev/ddev/master/pkg/globalconfig/schema.json",
-            "source": "github:ddev/ddev@cec563de5522063675345b0d0cfb57c856eb7e70",
+            "source": "github:ddev/ddev@5001dd0b3319148139620a33e27c321fd3845e9c",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
@@ -30907,7 +31837,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:f01b46757485eaea48b571b01c1d722abb93dbead11c7ccc695bf67b9bf42fb1",
+          "digest": "sha256:a52bf999ccc375f683f7f062fc999d51412b07116b84fd7f726968e2264e7eb7",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -30921,7 +31851,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/ddev/ddev/master/pkg/globalconfig/schema.json",
-          "sourceDigest": "sha256:0a98eea7ae5a008bbc3577ffb4fd934bf779011bf1e363eef81d94a7a10c0cb1"
+          "sourceDigest": "sha256:3a499f14f879d92f09f97a1896de72318300c0eb573e9595c19aa09c7a5b075e"
         }
       }
     },
@@ -31335,15 +32265,15 @@
     },
     {
       "id": "schema-30",
-      "contentDigest": "sha256:3bd755d2882c8853654ed3c9c1677ba9ade8fa788519e8da7dbe4b07ef670685",
+      "contentDigest": "sha256:e40d638cd91586425020245291f2fbd91f50923c0ee9b2d8c7ace871ed625e7d",
       "noticeDigest": "sha256:9a939b0c93b74c35c3fc26992708faeb9a19591a425efde76e2560901b70e559",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261130.1301",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/okteto/okteto/refs/heads/master/schema.json",
-            "source": "github:okteto/okteto@b7025c94bbe9b18ee169ecf425edf4c83a8ec7f4",
+            "source": "github:okteto/okteto@a4e316bf2aa50d06962bc8f94dc92596f9951abb",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -31353,7 +32283,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:80d9cc124f4723fdf5cf657d92e8cae46937aa843a6d51dc0f6510599abfc8fb",
+          "digest": "sha256:429d84bbf4c1607c9b490beb723875627f3abc9fd260a7d9a0971a5153c4b878",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -31369,7 +32299,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/okteto/okteto/refs/heads/master/schema.json",
-          "sourceDigest": "sha256:e873b9071813fcf3fda0a7663f47a67588ef36492e112bfc3326f1ae5b7b6941"
+          "sourceDigest": "sha256:c5fd5a752daa88a9cd3b1c80cf5a479218131aed88a06d509ddacff0b48bc2a0"
         }
       }
     },
@@ -31492,7 +32422,8 @@
       "contentDigest": "sha256:fc4ccd25e20770f4f8e8204130be2a939de14c82ce00f6b24f69930f89e1e696",
       "noticeDigest": "sha256:ef7e3f802d629b31f4d461c2a056d0edac0391b78074e1e319b258f4272291d6",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261123.1151",
+      "artifactRevision": "20261123.1151",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
@@ -31514,8 +32445,10 @@
         "description": "Rattler-build recipe",
         "dialect": "http://json-schema.org/draft-07/schema#",
         "fileMatch": [
-          "recipe.yaml",
-          "recipe.yml"
+          "**/recipe/recipe.yaml",
+          "**/recipe/recipe.yml",
+          "**/recipes/*/recipe.yaml",
+          "**/recipes/*/recipe.yml"
         ],
         "id": "schema-34",
         "name": "Rattler-build",
@@ -31569,15 +32502,15 @@
     },
     {
       "id": "schema-36",
-      "contentDigest": "sha256:6a11b44e5fd538d1dd569ed5d1685ed9cfda9c567d0455dda6a61c663585f38c",
+      "contentDigest": "sha256:af415876945f81266d80d90558fd82e9a735a3f2c0cd74cd68e0f2e4dd870cea",
       "noticeDigest": "sha256:1d734bb55eaf310d0420ddbd302db6c160a5598859fccb23a19a7e73fcea7fe4",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261130.1301",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/release-drafter/release-drafter/refs/heads/main/drafter/schema.json",
-            "source": "github:release-drafter/release-drafter@18706c7461eca02b589258398f335d281e164c44",
+            "source": "github:release-drafter/release-drafter@18ed9441670a25e60a7f19e759ea8e0820d30a97",
             "license": "ISC",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:000acd4ccc6ed8e327490f4787fff9f66f2fa193e56035da677c9cea6c9626c2",
@@ -31587,7 +32520,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:870802bb261f2865191232c71fd22ef10f230808254687f053808f3b7204025d",
+          "digest": "sha256:e019434056059fa91d1a34fa7d853d19bc5d6d1ce2de746ea965d1e647bdbc07",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 913
         },
@@ -31601,7 +32534,7 @@
         "provenance": {
           "license": "ISC",
           "source": "https://raw.githubusercontent.com/release-drafter/release-drafter/refs/heads/main/drafter/schema.json",
-          "sourceDigest": "sha256:f101b6ea5c52eb1cf01c75763cdc6a7f7998f24ba7324f2ab341b2a954fe0e28"
+          "sourceDigest": "sha256:dbba8b42617ab2231c90a29f31cdb404ee64884afb4f5ac281079cce4097d952"
         }
       }
     },
@@ -31808,15 +32741,15 @@
     },
     {
       "id": "schema-41",
-      "contentDigest": "sha256:29c54556635926ef15d5c9bf6fca5b52bb8007221a0d8e55bf4b3d9b7b276e9a",
+      "contentDigest": "sha256:052e530e569bf857b88fba375b895dd6bd0094fc5084af08bb89c84af95f1a15",
       "noticeDigest": "sha256:56a3105b1db27f9da4516a0869976de44d091e309d37517bdc9af4a5ab9d2cc3",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261123.1151",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/woodpecker-ci/woodpecker/main/pipeline/frontend/yaml/linter/schema/schema.json",
-            "source": "github:woodpecker-ci/woodpecker@2c1a483c612a6ddde8cdc2e626748e52a2386245",
+            "source": "github:woodpecker-ci/woodpecker@6630a881ef901a954bc9f0349dd85f3df69e1f43",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:a203768e1e09819b88c7671c8f4f7a368fb12dee05a57489fa0cc77245afd264",
@@ -31826,7 +32759,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:68758d95a4a825d4ae1816b468e25b297a04b4b5b0d921e78daeb800262c25fb",
+          "digest": "sha256:4340835441817aa5f9d12177e829ae8349593ba013742d913de36970d2272d48",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -31843,7 +32776,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/woodpecker-ci/woodpecker/main/pipeline/frontend/yaml/linter/schema/schema.json",
-          "sourceDigest": "sha256:3f00a2a2dc3224cd85152f4362c2668a26b16903ee14ebe13efe5a8d8bffd9c7"
+          "sourceDigest": "sha256:68a8f5dc12a9d4c730104c05ca3d192c2de589a52eae11033185d4bccf0239d4"
         }
       }
     },
@@ -33177,15 +34110,15 @@
     },
     {
       "id": "settings",
-      "contentDigest": "sha256:f6166bd39822dd16c80b05b0dcb20df47239c028681d342c97190a6241ac5a40",
+      "contentDigest": "sha256:8bb7e7a247c46383f8a24196014b66326a521dbe9f653e3c33f8bc16bd42590f",
       "noticeDigest": "sha256:9c28d91a4517b35b5108952fce4f0a4845a8947d96c85c7ff2f865e11a5982ee",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261207.1245",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/PrefectHQ/prefect/refs/heads/main/schemas/settings.schema.json",
-            "source": "github:prefecthq/prefect@42dc77457ad1f12b6bb55524c696ab8eda27be82",
+            "source": "github:prefecthq/prefect@07bc6a2475faab33cf21a4a7b02629baba45b300",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:302c6c9fca2c024cdfc4a0b8082fdd2dc52453c0d92e4ca2859f261acdc08774",
@@ -33195,7 +34128,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4f903271780cacdd75188d0e971e1eb6263ae43e8319608ef5197116c18d18c8",
+          "digest": "sha256:d0eee12f591dbc6116c1f349e5cce851374e7c19abf76cfa625d40a42ac7f2ad",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -33209,7 +34142,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/PrefectHQ/prefect/refs/heads/main/schemas/settings.schema.json",
-          "sourceDigest": "sha256:25cb4fd628c809d591612aeed99540a41581e62d2797e1166485bd2652af6d85"
+          "sourceDigest": "sha256:69dd58e39d55a2eb6206fa1f0eabcabaf0db5c71953e7e8436b8b587ba4c1016"
         }
       }
     },
@@ -33495,10 +34428,10 @@
     },
     {
       "id": "size-limit",
-      "contentDigest": "sha256:488607828ca4ed91d2fdde0c5cb776a1b7ed927eef11c06cf55eb530175dbb8a",
+      "contentDigest": "sha256:ca68cc088eb82879811b251e0a7fa70b8846c1f29bddab11816362de51800d12",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -33506,7 +34439,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:be2e79d6bfeaa3dea2d61899435369e89b9b11ff9cac4d9a5a643cb186b95509",
+          "digest": "sha256:43645318d4bf3df977b88fcd43c5a203d394a5cd7d070c7acccb42ad182a7f5b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 887
         },
@@ -33520,7 +34453,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/size-limit.json",
-          "sourceDigest": "sha256:6b2ca245a63cc535bd43376ef1e9709f2f2620cf250158b446d3f67aa8429269"
+          "sourceDigest": "sha256:aaa96ce27007349dfec572f89c07e6bdbc343cc6907611753a65f399802fcbb4"
         }
       }
     },
@@ -33877,15 +34810,15 @@
     },
     {
       "id": "sources",
-      "contentDigest": "sha256:9f53742c306681759bf725f0c5a9d416a4a06a70f7e545942deaf8af9fd3f320",
+      "contentDigest": "sha256:64e576ed0c2a795841302b27a1a89176e3c5807ccc3ef098c2a6805db00e8f8a",
       "noticeDigest": "sha256:bd446d6ace4bb4b5725d880c9d19b4b34fc02b18f35718681bed441fdfe9c792",
       "firstRevision": "20261026.0836",
-      "lastChangedRevision": "20261207.1245",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/simonvanlierde/sourceledger/main/src/sourceledger/sources.schema.json",
-            "source": "github:simonvanlierde/sourceledger@132d589fa74490b47c3ca35e01cfbebeadc61940",
+            "source": "github:simonvanlierde/sourceledger@5ad93975c5ba192f565e61cf446d5c286f9e13cc",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:532401d3e990f0458b76d856b29fd0c2371a2a3d66cf80606554f0c0179e7670",
@@ -33895,7 +34828,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:e6960ff6adff3f44299a3d367f28c3d9c0ab0af3eea221938f712144230e9024",
+          "digest": "sha256:bd2681f356f68119c00a166b73e0c482e9b9619a1e3416e39aa2abfc5bfdedeb",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 914
         },
@@ -33906,7 +34839,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/simonvanlierde/sourceledger/main/src/sourceledger/sources.schema.json",
-          "sourceDigest": "sha256:74d2ec678a50a344ce58d5b88122690dda56a5644c06fefa5183a6b4f3fc9acc"
+          "sourceDigest": "sha256:6ea6cb553542e9f08bdd8fcb19edbb514c7c402e30497d5bba1d60d20c4a0668"
         }
       }
     },
@@ -33977,15 +34910,15 @@
     },
     {
       "id": "spicepod",
-      "contentDigest": "sha256:5ddb249a974ae88ec36e7064b170d407f108711c8d10ac62715e0d9764b9697d",
+      "contentDigest": "sha256:5b412a972817a1faa6f32edcff659c157c4e57d7a917f6d9d8d304cf983232f6",
       "noticeDigest": "sha256:0910c8da6e01ee662f0a5d66e7b5383b1f085989f13ae98b565a47cc7570cd09",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/spiceai/spiceai/trunk/.schema/spicepod.schema.json",
-            "source": "github:spiceai/spiceai@dc61b58400648dbe7ecee51d38f60a776de3c2d4",
+            "source": "github:spiceai/spiceai@8b05931465e571b086509aeab7375f7a8264d6bb",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:84f1b133d14b3604a6d864653b12c4c7cc31bf2cbe96ad27cb6b05cd021dca4a",
@@ -33995,7 +34928,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:de359220641069a44600fdc037b5b18a15deed9f7d123e2862e66bfe87a10d0f",
+          "digest": "sha256:1680e0ccce0da1d9ec71093e6db7cf7de99ebd4b2ab19013252cb4a4a88a3b08",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -34010,7 +34943,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/spiceai/spiceai/trunk/.schema/spicepod.schema.json",
-          "sourceDigest": "sha256:d79840ff1f9803852441af7c26bceee19a36accd6bb82969aa598a5904d2a0e4"
+          "sourceDigest": "sha256:b50a487af3da6b82221f08ce36b4f132af5dc3fca08f587d5ae51c03dd8d9a43"
         }
       }
     },
@@ -34078,10 +35011,10 @@
     },
     {
       "id": "sqlc-2.0",
-      "contentDigest": "sha256:4e12ba4a064025702f051825dde15ab711707a58218a070823dca18b9fb022e6",
+      "contentDigest": "sha256:d68cab3b90dfe514e71e40cb7c008c5be33e22b5fcec570151475404385f4921",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -34089,7 +35022,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:6ff3c18320bc53d9db1058885da391f3b310b0d21c7eadc52858491d6c08c27c",
+          "digest": "sha256:2c43baf9704df5216b9a78fba5bd33338249fc7d8baebbd6378f02de61c79efe",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -34105,7 +35038,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/sqlc-2.0.json",
-          "sourceDigest": "sha256:8b8d79dca8550220230ef77f802e333c94d53c8878f458879e63cd93fdd08fb9"
+          "sourceDigest": "sha256:7e118a2cdcc4365ef93bcfe22dd14d34a3efb1d28560d2f4029855014e98f982"
         }
       }
     },
@@ -34541,10 +35474,10 @@
     },
     {
       "id": "stylelintrc",
-      "contentDigest": "sha256:5445776f5008a75dc152ff0c6ad47f3404f371e09b708d0adddb892d61e152a4",
+      "contentDigest": "sha256:53ae344207ddeb5eb6437d3f6ddbb1bd87df2316e63aac3fd11d3f90447d7ffe",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -34552,7 +35485,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:210eb9f0204c68bd57f817ecbdbbd0eba290744aedd0a2d0ef6a26c2d3bae269",
+          "digest": "sha256:41948554f7812fb750fdbe168aab4a4aa41a89735b28c14bb5f1dc28b45374f2",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -34569,7 +35502,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/stylelintrc.json",
-          "sourceDigest": "sha256:5feb9c99779b66aba85f754e4f293d279ca36561c675e959116df8ac426c2115"
+          "sourceDigest": "sha256:2951ad3276f35802689548c028bc589aa60a63f7b26efebbd35ab3bd186d6c48"
         }
       }
     },
@@ -35479,10 +36412,10 @@
     },
     {
       "id": "template",
-      "contentDigest": "sha256:d06c9b7e2996e4f73dc8cd83e736ed9c10f31b3e2b6d18467b6fe15c66558de6",
+      "contentDigest": "sha256:c450081d671839daef434818c9477866e09e640df6dd62771ac93eade7a251d4",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -35490,7 +36423,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:a7baeea705522bc24ef284edfa284272b19566b55c1b369fe297c6113ac0d02c",
+          "digest": "sha256:db9e1e156e69731de1f72fe9ca98fcd3a433926e672bbd9464a70eb189aba3a5",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -35504,7 +36437,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/template.json",
-          "sourceDigest": "sha256:7b443d34f63d6fde9c1256561f7a28ba551a3e44e1003d2c580a239f6629f71b"
+          "sourceDigest": "sha256:d654fdf7dab172dcf2f4784f5adf52aa715d32a9624f1e7778629a77a0c60759"
         }
       }
     },
@@ -35693,15 +36626,15 @@
     },
     {
       "id": "testconfig",
-      "contentDigest": "sha256:4501c8fbc5a75e3eb041744a6be87a2a4d21c5bbe27cb9c451fe06ef9f1dc849",
+      "contentDigest": "sha256:25a102180377dcb9da98e367305515363394f4ab5df5a89ce573014f8b52e858",
       "noticeDigest": "sha256:47f8ae3f12b6ad34aed9d26ed3ef80bf2de1d4dba6d1c3e5197fa34e0d108fc2",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/microsoft/testfx/main/docs/testconfig.schema.json",
-            "source": "github:microsoft/testfx@49d54feeac7c47fbb24bf555ce64eb67a399a975",
+            "source": "github:microsoft/testfx@f9253d54f2009fd933e75d64e93caf37aab2e2d6",
             "license": "MIT",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:4d0502953fdb7784a9ca9e1f7e93da5db076de7c52456d6a2a666327a1a9981d",
@@ -35711,7 +36644,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:f0d4e981edccef6275824141606c78a3c62f0b5b23a961cf66704c31d87ee916",
+          "digest": "sha256:fea2ba819be5cf0f4c6a7ae3e73560c2b5c67919700ec5ac4a0fd21cdc54646b",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -35726,7 +36659,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/microsoft/testfx/main/docs/testconfig.schema.json",
-          "sourceDigest": "sha256:45dafc96f5a1f6ff32dae93b1bf9003818d4b2297edc44d5dd2fd619ca7788b0"
+          "sourceDigest": "sha256:a6b6fbd91948555fe73d1b44734589bc464f3c0db654f0021544df445f3616ef"
         }
       }
     },
@@ -36246,10 +37179,10 @@
     },
     {
       "id": "tmlanguage",
-      "contentDigest": "sha256:71281b0c1f327d5ab88942c25baa9e985def458e32d17fd366efd1047362a009",
+      "contentDigest": "sha256:3dd49ce40e136be543a77ecaf8d0627443ac5aceebe17e893ce58e550285b595",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -36257,7 +37190,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:ff8e922a7289ebb15bb7bac026409d27fd0e3fc6d309217d827c7fc3390408d2",
+          "digest": "sha256:09e187629b6d703e1a16031a8364896cce33cf7c442a561b7da25ed950e8ec08",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -36274,7 +37207,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/tmlanguage.json",
-          "sourceDigest": "sha256:d5ed6d2d5c0fbd480d5184079e13c835b3997c2b03f6d0096a4506db55367cb9"
+          "sourceDigest": "sha256:ef9e997a62ad9117f81cee61136d224f07e64765b527af9c8c3583b18c3ec281"
         }
       }
     },
@@ -36414,10 +37347,10 @@
     },
     {
       "id": "traefik-v2",
-      "contentDigest": "sha256:58fa5496e396fb9648b127001cdfa7c93731c41e115dabc351a94e6597b38b3c",
+      "contentDigest": "sha256:b1532a7e6805e9c19bf5f3547a038bcc7df486abcfd651aa926ea02ae7ea2b54",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261116.1043",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -36425,7 +37358,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:44f51c21a5f5eb0d8661345901f8aed72b5fa7267688d4e2d51bf7db1a4ce4db",
+          "digest": "sha256:489a62a55dac508ce6348e5cb291b0061e83668ffe82917545ed5f1d31266424",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -36440,16 +37373,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/traefik-v2.json",
-          "sourceDigest": "sha256:c68b3226e34c81f90c70776c063bd4d356758cdc7e717be89f6c21f0a4534f8f"
+          "sourceDigest": "sha256:ec942c03b98dff36e96d8b2b829402633fe6e59fda48f49635fa9b5507fddca2"
         }
       }
     },
     {
       "id": "traefik-v2-file-provider",
-      "contentDigest": "sha256:0789fc1d196bf57a61ad6490aa6dc31ea080e4786a8c9477b0b0be710bf959e4",
+      "contentDigest": "sha256:fe2802366853c99abe80df152470766e285dfb16b27cbf214e814e76f5b166ef",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -36457,7 +37390,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:b92232ec79e1b6a2a953110d238b377ee993aa24411a9d5b05c1b542fcc74259",
+          "digest": "sha256:61f871816c708c68c8460953776355673dc6f3503f1df636aac971553dccac9c",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -36468,16 +37401,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/traefik-v2-file-provider.json",
-          "sourceDigest": "sha256:522a5910fa1ac59ec8d5be21039f93aa16687c3e311c098893dab6c34c78691c"
+          "sourceDigest": "sha256:1112a06194e31d77623688db5d16a31843b937028360d8d480d3132b32b0762c"
         }
       }
     },
     {
       "id": "traefik-v3",
-      "contentDigest": "sha256:10cfa6e23b9b7376ce1fe1f6ea68a1d4a2a2dc155787ce012fa31a479a9f3ca8",
+      "contentDigest": "sha256:3da2ee357575a9cd00c3026311cad7f51d64af7bd24a5d2f36ce27222559ce7b",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261116.1043",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -36485,7 +37418,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:2a0a2c0c7e1b0582ccbd167548f4462aa7ae87139139dbb4d0c37ff7787cb488",
+          "digest": "sha256:cf0d48ba6f1452c9fa153e9d64165bf3518a73c6e73315c699946e3df395796d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -36496,16 +37429,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/traefik-v3.json",
-          "sourceDigest": "sha256:e37e8545507ebbc8e19ee1c5bf1c15c765668480932507513489c7c0d9f26f7d"
+          "sourceDigest": "sha256:893b07206e0c552c8d32052913125e2a89423808fd4a8d3ec3e6746bb44b4957"
         }
       }
     },
     {
       "id": "traefik-v3-file-provider",
-      "contentDigest": "sha256:042400b0af88b5582a61e930ee1a0616028fab8a3f831eb51b47207b284b9271",
+      "contentDigest": "sha256:edf26f98706e64fea9604abf8c21d860236047948ca1d3767c15d509596dc526",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -36513,7 +37446,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:72b2b13b2257ec514ecac032fd976adf8303a409b55946b3bffccc1019e4545f",
+          "digest": "sha256:50f305c84bab1194f61f6c85f23dbd90a5c7ee95024355e64889881c39f9648d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -36524,21 +37457,21 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/traefik-v3-file-provider.json",
-          "sourceDigest": "sha256:90f0ce6cc7debb25e9454cdb75ec997f0822f97951a8f71dfe900d0f722b3ca3"
+          "sourceDigest": "sha256:c52d909ed8c0a0596bcb5d81fd52baef3a745438bf2fe5a684f0949338446ff7"
         }
       }
     },
     {
       "id": "transcend-yml-schema-latest",
-      "contentDigest": "sha256:d36aecdd760a34d6bb37fb4bfdb5b60b6e006bfdb1dac78b8d3ad5bee77226ad",
+      "contentDigest": "sha256:19083e4cf8941873e7439f6a2783a2b08327fb4198fd95a5d29ead77975ba36c",
       "noticeDigest": "sha256:9500e80d0b581cc8f0edbcbc0d7dff648c0ba8d2a065d0ce49b397f5402fe89e",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/transcend-io/tools/refs/heads/main/packages/cli/schema/transcend-yml-schema-latest.json",
-            "source": "github:transcend-io/tools@b4c3fafd16479dea1be47a8f2ded3b674625b368",
+            "source": "github:transcend-io/tools@71c53292c0e5521e97a2c66919fc0e7867b2592f",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -36548,7 +37481,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:c9b6b1713d07bebce9078f8f577df3c174956a3e2aa1bc27f96b55d0a90ccf50",
+          "digest": "sha256:05b2a9214371476da3fefe028caf3e0e58ccd24ad4ecd33fa554092e546b2c33",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -36563,7 +37496,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/transcend-io/tools/refs/heads/main/packages/cli/schema/transcend-yml-schema-latest.json",
-          "sourceDigest": "sha256:fa1784653ee34ae4663a5dba6e2225d9c0615442ba6d217350aafc966ea8053b"
+          "sourceDigest": "sha256:b557694be27f7aa3d1917306276de0d249eae174b178c6200abc9a6b009e5526"
         }
       }
     },
@@ -37706,10 +38639,10 @@
     },
     {
       "id": "uds-bundle",
-      "contentDigest": "sha256:d4d98691c89d070ab3df0e38a737587720df9a984515c5ace5897935d8f2ed84",
+      "contentDigest": "sha256:3b7f687327646eb2fe2972b8289e9fa703deaf5a0f24d39a011e27b225efab02",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261116.1043",
-      "lastChangedRevision": "20261116.1043",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -37717,12 +38650,12 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:d55b4c001388924264192394218f344608691c981747ba63c0ad0fc35de34ffb",
+          "digest": "sha256:14b28006cb5afe163e1ce906a6453f7c41a188799e03be320d7c6ca30c5b5358",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
         "description": "UDS CLI bundle definition, grouping Zarf packages for deployment as a single unit",
-        "dialect": "http://json-schema.org/draft-04/schema#",
+        "dialect": "http://json-schema.org/draft-07/schema#",
         "fileMatch": [
           "uds-bundle.yaml",
           "uds-bundle.yml"
@@ -37732,7 +38665,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/uds-bundle.json",
-          "sourceDigest": "sha256:d264116f1c223e164e1380708a0e4dbef7e6b3da301c198411fab5eec23ddbb4"
+          "sourceDigest": "sha256:09cf74454c697ccad0da1f8519f363494ede184bc1a69550c6cf8fb23b0b64e1"
         }
       }
     },
@@ -38465,15 +39398,15 @@
     },
     {
       "id": "values",
-      "contentDigest": "sha256:2a81a3c2b0e5186d2ea2ff0b3946a06cda0d0c71a948b50eb469542b30e4be93",
+      "contentDigest": "sha256:df658e25029e38786a62b7566dbf69c2cd159921fd3d32a08f95b97899bb6719",
       "noticeDigest": "sha256:a6065f14529c4a6f63c801703bed50bff303b41ab3a254aec9cc1e34e0e1ea14",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261214.1836",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/loft-sh/vcluster/main/chart/values.schema.json",
-            "source": "github:loft-sh/vcluster@2a13a780ef5d314f96e5be7ce77b311632f95a7e",
+            "source": "github:loft-sh/vcluster@29335cbed22ec964fd873ee8d1d21455a260b2dc",
             "license": "Apache-2.0",
             "licenseFile": "LICENSE",
             "licenseDigest": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -38483,7 +39416,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:3e90797c59794a228c3d1034199417c5823aa37330ddf7e6671071df2da9fa2e",
+          "digest": "sha256:fb59249572501994c9e9ec72264ad84d47e5bbbd1b29380004a73c443ff5e9d9",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -38500,7 +39433,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://raw.githubusercontent.com/loft-sh/vcluster/main/chart/values.schema.json",
-          "sourceDigest": "sha256:247be895b1f6d7448fb828f218259b4f966efa5c198844ce8eb011fc68acc5aa"
+          "sourceDigest": "sha256:489c0f14aa0d58f2f2e3edd8e4b21f6894c25477f717e19bea5bb838321e02a6"
         }
       }
     },
@@ -39619,15 +40552,15 @@
     },
     {
       "id": "webcondenser",
-      "contentDigest": "sha256:b4c97ec3d2f0f7a05c65a877438d571baf9beaf95b5516b819652665b0d20b79",
+      "contentDigest": "sha256:418e2472357e85da87cb05fce4a19c5b2df2337aec545dba85d4dc6ff03ec405",
       "noticeDigest": "sha256:7d5285f973da069381c80fe2df3f1adf788f2197a2039973422e2829b01a0e5b",
       "firstRevision": "20261207.1245",
-      "lastChangedRevision": "20261221.1009",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "detections": [
           {
             "url": "https://raw.githubusercontent.com/failwyn/WebCondenser/main/schema/webcondenser.schema.json",
-            "source": "github:failwyn/webcondenser@073759c824ba18fae7ad3039fa533f4aecc25ee9",
+            "source": "github:failwyn/webcondenser@c7bb3410a9a389e25d49a251c3e34f10876d1055",
             "license": "MIT",
             "licenseFile": "LICENSE.txt",
             "licenseDigest": "sha256:9799d3611dc8550ed6863b9a676e20f6bd0f949d36aab069fb0407188bb1a74c",
@@ -39637,7 +40570,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:1a12488a164a3c9cc0c26fec4b957a9399e09b334423ca3f28aed5d9a7062a31",
+          "digest": "sha256:03173fb660bcb2381d172c452a0ec3f10da0aea86a64a78140a62bbcea82ceab",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -39651,7 +40584,7 @@
         "provenance": {
           "license": "MIT",
           "source": "https://raw.githubusercontent.com/failwyn/WebCondenser/main/schema/webcondenser.schema.json",
-          "sourceDigest": "sha256:1be0082e9077d9b579a9d804cf786f8087e0ffc125af0a1feccd5a880c0d069a"
+          "sourceDigest": "sha256:27992e52a8440cc40b1384df1e551135481beb7d9231e29ee0190f078cf43169"
         }
       }
     },
@@ -40386,10 +41319,10 @@
     },
     {
       "id": "yamlfmt",
-      "contentDigest": "sha256:696d8e476e8125210a2726fb4d71bdd5f5355273de0181931b3c6dce7b902c98",
+      "contentDigest": "sha256:475119d81003abbe78a9c00b6130d78ac408d6c3cc9286873b8f870b820f19a5",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -40397,7 +41330,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:8e46c093f5af2cfe8b825ec08653ae8c7dd5f4e9887765acbbeb2fc3330c040e",
+          "digest": "sha256:a8942d3961450cd6ab98c7a0b7d874261ec5b0bf731069063a07c99a5226624d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -40415,7 +41348,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/yamlfmt.json",
-          "sourceDigest": "sha256:12af42ab0c875d2ceb7fbe4abe9a54664f18349c7c43e3a4538cb7e57870292c"
+          "sourceDigest": "sha256:e3e9f495af46f78744447b5729023818fbf287504e9a003cd510b50bcd4102e1"
         }
       }
     },
@@ -40631,10 +41564,10 @@
     },
     {
       "id": "zarf",
-      "contentDigest": "sha256:5ed145908d8163e5081f33e16bec5b51b7a40caed7a3f660e1fe9648a9e77788",
+      "contentDigest": "sha256:91b89f82ba3ba53a154a59748fc88ae2498b88928bfb99f821e6641c949dc8fe",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20261116.1043",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -40642,7 +41575,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:1156155d3da0ea3b6992fde51ffa8751451b926feb08a853ad0a031918e8175e",
+          "digest": "sha256:532f80862142414e8e04a6e668111b8b08e18be88c392bfa5d81014942d0b26d",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 918
         },
@@ -40658,7 +41591,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/zarf.json",
-          "sourceDigest": "sha256:023918145967ef4f8e85b8e31f3b90200bab265eae02ca42d830661c40d7a4ef"
+          "sourceDigest": "sha256:dadebea61a4976655e4898b7e2817a7dcfba43d170dad92278c0e32fc342d17a"
         }
       }
     },
@@ -40703,10 +41636,10 @@
     },
     {
       "id": "zeropress-build-pages-config-1.0",
-      "contentDigest": "sha256:f27eceefa7c0b5494c6a0f021d9b0cb83635e86eecc8972ae40cf9300cb6d6e5",
+      "contentDigest": "sha256:210ce9061f1c3f40c93e134f3cd23e89d6660a3e36d4b89251c7a40373c533db",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261012.1017",
-      "lastChangedRevision": "20261012.1017",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -40714,7 +41647,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:d7d3be3efa16c52802c5a1b2bfc652e6688242b7262c043c3d2e7805c23b0e0a",
+          "digest": "sha256:1f96c5f2193ee23f09d195ae9932a6638b108ade926898071359bb820eb2bee9",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -40728,16 +41661,16 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/zeropress-build-pages-config-1.0.json",
-          "sourceDigest": "sha256:b6a53b6bc410a2786872d0c299986278e29081d04019ebf2e0a2933f44d303b7"
+          "sourceDigest": "sha256:4e27a775c4d6bd5ff179261df4f50cefc8e38294317a866e8b8dee3b6757677f"
         }
       }
     },
     {
       "id": "zeropress-preview-data-0.7",
-      "contentDigest": "sha256:ab0cc7cd69e520a554b93bc5f353c8a17e8b1908b88928f0815e12527cf56496",
+      "contentDigest": "sha256:7ffafb2f9875836cfebcad25dfa9642b839b888a12b54c0f96a9637937c0b5e7",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261012.1017",
-      "lastChangedRevision": "20261012.1017",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -40745,7 +41678,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4a751b1eeb3940bbdbf766c873ae0275dc5eb7dbb1c13e8eef3c3b43703c5e94",
+          "digest": "sha256:14237eb66debe9646d979456c9648d8195738fc5058b228f063fee72fede129c",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 916
         },
@@ -40759,7 +41692,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/zeropress-preview-data-0.7.json",
-          "sourceDigest": "sha256:78ce1b7fecce95cb2d2955fa7573c17c82a11d23ffd965bab3644dbfe205ac8e"
+          "sourceDigest": "sha256:1ea80fc1f9a03f549dac7faafc2e8dd2441cd63ed32d5de952cf6635019558cb"
         }
       }
     },
@@ -40793,10 +41726,10 @@
     },
     {
       "id": "zeropress-wxr-import-base-0.7",
-      "contentDigest": "sha256:6ba6f7ecf8b783abdc5b9e03f032af2963c1ff1a00dd5f0f4d8ae2df78264ca9",
+      "contentDigest": "sha256:917acb84098908bb52c6e4718cde36a19f6ab5d0bb2d80eb50c979a6b34227f2",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20261012.1017",
-      "lastChangedRevision": "20261019.0833",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -40804,7 +41737,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:4ee5d5644e74d91e8da225b5cc0849381e7b507cec4b27f441cd553bb6cf8bbc",
+          "digest": "sha256:7feefb2cd9597fa9f03bbcc3221c356db0486805137bae46f3f888565f1e4af9",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 917
         },
@@ -40818,7 +41751,7 @@
         "provenance": {
           "dependencies": [
             {
-              "digest": "sha256:78ce1b7fecce95cb2d2955fa7573c17c82a11d23ffd965bab3644dbfe205ac8e",
+              "digest": "sha256:1ea80fc1f9a03f549dac7faafc2e8dd2441cd63ed32d5de952cf6635019558cb",
               "source": "https://www.schemastore.org/zeropress-preview-data-0.7.json"
             }
           ],
@@ -40871,10 +41804,10 @@
     },
     {
       "id": "zuul",
-      "contentDigest": "sha256:aea1cd8f49a4819fe8891d59f14656422b9c020e16cdd6c76a48ae980f3710aa",
+      "contentDigest": "sha256:eabb29575e920b4c11694d0540ee93e0dca5fb6325767021845df1a62f6bf359",
       "noticeDigest": "sha256:dac2abfbb12a88810e0f88022d81582ce29c463cc567fb0f00f9151aaafbe118",
       "firstRevision": "20260929.1809",
-      "lastChangedRevision": "20260929.1809",
+      "lastChangedRevision": "20261228.1055",
       "licenseDecision": {
         "rules": [
           "schemastore"
@@ -40882,7 +41815,7 @@
       },
       "entry": {
         "artifact": {
-          "digest": "sha256:0cbd7652b525a5236a53659265b5ad81ec700a888ca9fd4e3f2f6c593836f9e1",
+          "digest": "sha256:1ebf25f010a93e1d96e7a12e3ca0631eeadc68956f534dceef1b87bbf5bba51e",
           "mediaType": "application/vnd.oci.image.manifest.v1+json",
           "size": 915
         },
@@ -40897,7 +41830,7 @@
         "provenance": {
           "license": "Apache-2.0",
           "source": "https://www.schemastore.org/zuul.json",
-          "sourceDigest": "sha256:c3b9c82b5724a79f00c33161ccb09126f39ad96b80b879d89c7a9397673c5d55"
+          "sourceDigest": "sha256:8e9746e755c20853c7c16fcded2596dd18b9b40c25da7a8abe884f9b067d740e"
         }
       }
     }
